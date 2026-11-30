@@ -26137,7 +26137,8 @@
           {
             "descriptions": [
               "12\"",
-              "33 ⅓ RPM"
+              "33 ⅓ RPM",
+              "White Label"
             ],
             "name": "Vinyl",
             "qty": "1",
@@ -43161,6 +43162,62 @@
       "id": 545037,
       "rating": 0,
       "resource_url": "https://api.discogs.com/users/chris-towa/wants/545037"
+    },
+    {
+      "basic_information": {
+        "artists": [
+          {
+            "anv": "",
+            "id": 792383,
+            "join": "",
+            "name": "Okain",
+            "resource_url": "https://api.discogs.com/artists/792383",
+            "role": "",
+            "tracks": ""
+          }
+        ],
+        "cover_image": "https://i.discogs.com/GXdqgKDc8PAjiDfO71ULq2q8946jkMX6AonAQ2M2CD8/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTMw/NzcyLTE1NTYxODc5/MjEtNTQyNi5qcGVn.jpeg",
+        "formats": [
+          {
+            "descriptions": [
+              "12\"",
+              "33 ⅓ RPM",
+              "EP"
+            ],
+            "name": "Vinyl",
+            "qty": "1"
+          }
+        ],
+        "genres": [
+          "Electronic"
+        ],
+        "id": 13530772,
+        "labels": [
+          {
+            "catno": "TALMAN07",
+            "entity_type": "1",
+            "entity_type_name": "Label",
+            "id": 929535,
+            "name": "Talman Records",
+            "resource_url": "https://api.discogs.com/labels/929535"
+          }
+        ],
+        "master_id": 0,
+        "master_url": null,
+        "resource_url": "https://api.discogs.com/releases/13530772",
+        "styles": [
+          "Tech House",
+          "Deep House",
+          "Minimal"
+        ],
+        "thumb": "https://i.discogs.com/kjONPA-tNnwcUo9JMgmhBFZJ53TBmTfMBdB-lXN51hQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNTMw/NzcyLTE1NTYxODc5/MjEtNTQyNi5qcGVn.jpeg",
+        "title": "Ball Trap EP ",
+        "year": 2019
+      },
+      "date_added": "2026-11-29T22:10:44-08:00",
+      "id": 13530772,
+      "rating": 0,
+      "resource_url": "https://api.discogs.com/users/chris-towa/wants/13530772"
     },
     {
       "basic_information": {

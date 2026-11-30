@@ -1,9 +1,18 @@
 {
   "collection_added": [],
   "collection_removed": [],
-  "generated_at": "2026-11-29T14:19:31.650363+00:00",
+  "generated_at": "2026-11-30T17:00:03.724903+00:00",
   "initial_sync": false,
   "username": "chris-towa",
-  "wantlist_added": [],
+  "wantlist_added": [
+    {
+      "added": "2026-11-29T22:10:44-08:00",
+      "artist": "Okain",
+      "label": "Talman Records",
+      "release_id": 13530772,
+      "title": "Ball Trap EP ",
+      "year": 2019
+    }
+  ],
   "wantlist_removed": []
 }
