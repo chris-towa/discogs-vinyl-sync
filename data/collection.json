@@ -51,8 +51,15 @@
         "year": 2000
       },
       "date_added": "2026-06-05T08:16:26-07:00",
+      "folder_id": 1,
       "id": 24209,
       "instance_id": 2152144511,
+      "notes": [
+        {
+          "field_id": 1,
+          "value": "Very Good Plus (VG+)"
+        }
+      ],
       "rating": 0
     },
     {
@@ -114,6 +121,7 @@
         "year": 2011
       },
       "date_added": "2014-07-11T11:00:12-07:00",
+      "folder_id": 8123655,
       "id": 3010992,
       "instance_id": 107677497,
       "rating": 0
@@ -186,6 +194,7 @@
         "year": 1996
       },
       "date_added": "2024-12-23T01:51:02-08:00",
+      "folder_id": 8123655,
       "id": 16099,
       "instance_id": 1872268917,
       "rating": 0
@@ -243,6 +252,7 @@
         "year": 2011
       },
       "date_added": "2024-12-23T01:53:08-08:00",
+      "folder_id": 8123655,
       "id": 2802027,
       "instance_id": 1872269832,
       "rating": 0
@@ -298,6 +308,7 @@
         "year": 2013
       },
       "date_added": "2024-12-23T01:25:18-08:00",
+      "folder_id": 8123655,
       "id": 8089938,
       "instance_id": 1872256722,
       "rating": 0
@@ -365,6 +376,7 @@
         "year": 2016
       },
       "date_added": "2026-08-16T08:02:01-07:00",
+      "folder_id": 1,
       "id": 8431194,
       "instance_id": 2174456455,
       "rating": 0
@@ -421,6 +433,7 @@
         "year": 2021
       },
       "date_added": "2026-08-26T12:54:37-07:00",
+      "folder_id": 1,
       "id": 17486365,
       "instance_id": 2177927523,
       "rating": 0
@@ -486,6 +499,7 @@
         "year": 2018
       },
       "date_added": "2024-12-23T01:19:28-08:00",
+      "folder_id": 8123655,
       "id": 12143527,
       "instance_id": 1872254361,
       "rating": 0
@@ -542,6 +556,7 @@
         "year": 2016
       },
       "date_added": "2016-09-05T08:14:47-07:00",
+      "folder_id": 8123655,
       "id": 8413445,
       "instance_id": 186865076,
       "rating": 0
@@ -596,6 +611,7 @@
         "year": 2026
       },
       "date_added": "2026-06-27T06:58:03-07:00",
+      "folder_id": 1,
       "id": 37449210,
       "instance_id": 2158830592,
       "rating": 0
@@ -652,6 +668,7 @@
         "year": 2024
       },
       "date_added": "2024-12-21T07:15:49-08:00",
+      "folder_id": 8123655,
       "id": 30858783,
       "instance_id": 1870466667,
       "rating": 0
@@ -707,6 +724,7 @@
         "year": 2016
       },
       "date_added": "2017-07-28T19:43:21-07:00",
+      "folder_id": 8123655,
       "id": 9297153,
       "instance_id": 242045198,
       "rating": 0
@@ -762,6 +780,7 @@
         "year": 2020
       },
       "date_added": "2026-08-02T01:20:22-07:00",
+      "folder_id": 1,
       "id": 16506468,
       "instance_id": 2169759576,
       "rating": 0
@@ -816,6 +835,7 @@
         "year": 1996
       },
       "date_added": "2026-08-02T03:01:10-07:00",
+      "folder_id": 1,
       "id": 30873,
       "instance_id": 2169781243,
       "rating": 0
@@ -874,6 +894,7 @@
         "year": 2013
       },
       "date_added": "2015-04-14T09:22:26-07:00",
+      "folder_id": 8123655,
       "id": 4445420,
       "instance_id": 126742138,
       "rating": 0
@@ -932,6 +953,7 @@
         "year": 2016
       },
       "date_added": "2017-07-28T19:38:53-07:00",
+      "folder_id": 8123655,
       "id": 8832347,
       "instance_id": 242044502,
       "rating": 0
@@ -987,6 +1009,7 @@
         "year": 2002
       },
       "date_added": "2024-12-23T02:00:19-08:00",
+      "folder_id": 8123655,
       "id": 344492,
       "instance_id": 1872273015,
       "rating": 0
@@ -1046,6 +1069,7 @@
         "year": 2003
       },
       "date_added": "2024-12-23T02:00:32-08:00",
+      "folder_id": 8123655,
       "id": 821790,
       "instance_id": 1872273132,
       "rating": 0
@@ -1100,6 +1124,7 @@
         "year": 2024
       },
       "date_added": "2025-01-06T09:53:56-08:00",
+      "folder_id": 1,
       "id": 28071112,
       "instance_id": 1889630085,
       "rating": 0
@@ -1156,6 +1181,7 @@
         "year": 2026
       },
       "date_added": "2026-06-17T22:44:43-07:00",
+      "folder_id": 1,
       "id": 36509722,
       "instance_id": 2156157610,
       "rating": 0
@@ -1173,7 +1199,7 @@
             "tracks": ""
           }
         ],
-        "cover_image": "",
+        "cover_image": "https://i.discogs.com/cTQHhgwaYxZ7kupU8Tk30MtWYVN166wyS6j307CdiKQ/rs:fit/g:sm/q:90/h:600/w:587/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MjAx/MTE4LTE3ODIwMDU0/NzktMjc1NS5qcGVn.jpeg",
         "formats": [
           {
             "descriptions": [
@@ -1205,11 +1231,12 @@
           "Tech House",
           "UK Garage"
         ],
-        "thumb": "",
+        "thumb": "https://i.discogs.com/CD1fulRr5uYa3iVeZFfKUcMusBi-m1-QjmFk8hSIpB0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2MjAx/MTE4LTE3ODIwMDU0/NzktMjc1NS5qcGVn.jpeg",
         "title": "Different Shapes / Eurocup Mess",
         "year": 0
       },
       "date_added": "2026-06-12T04:11:14-07:00",
+      "folder_id": 1,
       "id": 36201118,
       "instance_id": 2154310765,
       "rating": 0
@@ -1274,6 +1301,7 @@
         "year": 2025
       },
       "date_added": "2026-06-12T04:09:19-07:00",
+      "folder_id": 1,
       "id": 35932738,
       "instance_id": 2154310390,
       "rating": 0
@@ -1330,6 +1358,7 @@
         "year": 2026
       },
       "date_added": "2026-10-07T07:30:49-07:00",
+      "folder_id": 1,
       "id": 37990503,
       "instance_id": 2191730109,
       "rating": 0
@@ -1385,6 +1414,7 @@
         "year": 2026
       },
       "date_added": "2026-06-12T04:13:46-07:00",
+      "folder_id": 1,
       "id": 37040235,
       "instance_id": 2154311235,
       "rating": 0
@@ -1440,6 +1470,7 @@
         "year": 1996
       },
       "date_added": "2026-09-17T12:50:08-07:00",
+      "folder_id": 1,
       "id": 4747292,
       "instance_id": 2185250870,
       "rating": 0
@@ -1494,6 +1525,7 @@
         "year": 2013
       },
       "date_added": "2015-04-24T17:04:59-07:00",
+      "folder_id": 8123655,
       "id": 4654747,
       "instance_id": 127745909,
       "rating": 0
@@ -1551,6 +1583,7 @@
         "year": 2023
       },
       "date_added": "2026-08-12T22:24:23-07:00",
+      "folder_id": 1,
       "id": 25807819,
       "instance_id": 2173317043,
       "rating": 0
@@ -1603,6 +1636,7 @@
         "year": 2019
       },
       "date_added": "2026-06-29T02:50:56-07:00",
+      "folder_id": 1,
       "id": 13542189,
       "instance_id": 2159432297,
       "rating": 0
@@ -1666,6 +1700,7 @@
         "year": 2019
       },
       "date_added": "2026-06-29T02:52:06-07:00",
+      "folder_id": 1,
       "id": 13729453,
       "instance_id": 2159432483,
       "rating": 0
@@ -1718,6 +1753,7 @@
         "year": 2023
       },
       "date_added": "2026-10-07T07:43:41-07:00",
+      "folder_id": 1,
       "id": 28360420,
       "instance_id": 2191733953,
       "rating": 0
@@ -1771,6 +1807,7 @@
         "year": 2015
       },
       "date_added": "2015-06-19T08:52:14-07:00",
+      "folder_id": 8123655,
       "id": 7015341,
       "instance_id": 132856327,
       "rating": 0
@@ -1829,6 +1866,7 @@
         "year": 2005
       },
       "date_added": "2024-12-23T01:22:32-08:00",
+      "folder_id": 8123655,
       "id": 1083684,
       "instance_id": 1872255576,
       "rating": 0
@@ -1883,6 +1921,7 @@
         "year": 2013
       },
       "date_added": "2014-06-22T19:32:37-07:00",
+      "folder_id": 8123655,
       "id": 4627122,
       "instance_id": 107677502,
       "rating": 0
@@ -1936,6 +1975,7 @@
         "year": 2013
       },
       "date_added": "2014-06-22T19:30:40-07:00",
+      "folder_id": 8123655,
       "id": 4819103,
       "instance_id": 107677506,
       "rating": 0
@@ -1989,6 +2029,7 @@
         "year": 2013
       },
       "date_added": "2015-06-08T20:17:22-07:00",
+      "folder_id": 8123655,
       "id": 5084181,
       "instance_id": 131956703,
       "rating": 0
@@ -2051,6 +2092,7 @@
         "year": 2005
       },
       "date_added": "2014-08-15T22:29:03-07:00",
+      "folder_id": 8123655,
       "id": 2925140,
       "instance_id": 107677496,
       "rating": 0
@@ -2104,6 +2146,7 @@
         "year": 2022
       },
       "date_added": "2025-03-18T01:07:14-07:00",
+      "folder_id": 1,
       "id": 23666366,
       "instance_id": 1967601965,
       "rating": 0
@@ -2161,6 +2204,7 @@
         "year": 2013
       },
       "date_added": "2024-12-23T01:21:01-08:00",
+      "folder_id": 8123655,
       "id": 5070273,
       "instance_id": 1872254991,
       "rating": 0
@@ -2214,6 +2258,7 @@
         "year": 2020
       },
       "date_added": "2026-10-14T10:16:00-07:00",
+      "folder_id": 1,
       "id": 14682195,
       "instance_id": 2194149321,
       "rating": 0
@@ -2268,6 +2313,7 @@
         "year": 2023
       },
       "date_added": "2024-12-21T07:07:23-08:00",
+      "folder_id": 8123655,
       "id": 27311190,
       "instance_id": 1870457604,
       "rating": 0
@@ -2330,6 +2376,7 @@
         "year": 2026
       },
       "date_added": "2026-11-05T22:44:09-08:00",
+      "folder_id": 1,
       "id": 38849529,
       "instance_id": 2201598897,
       "rating": 0
@@ -2384,6 +2431,7 @@
         "year": 1999
       },
       "date_added": "2026-08-26T12:43:00-07:00",
+      "folder_id": 1,
       "id": 2250445,
       "instance_id": 2177924078,
       "rating": 0
@@ -2442,6 +2490,7 @@
         "year": 2026
       },
       "date_added": "2026-08-26T12:54:05-07:00",
+      "folder_id": 1,
       "id": 36727429,
       "instance_id": 2177927384,
       "rating": 0
@@ -2498,6 +2547,7 @@
         "year": 2011
       },
       "date_added": "2026-08-12T22:26:01-07:00",
+      "folder_id": 1,
       "id": 3082539,
       "instance_id": 2173317201,
       "rating": 0
@@ -2551,6 +2601,7 @@
         "year": 2009
       },
       "date_added": "2026-09-14T00:13:15-07:00",
+      "folder_id": 1,
       "id": 1756755,
       "instance_id": 2184181545,
       "rating": 0
@@ -2613,6 +2664,7 @@
         "year": 2024
       },
       "date_added": "2024-12-24T14:35:04-08:00",
+      "folder_id": 1,
       "id": 32543835,
       "instance_id": 1873798278,
       "rating": 0
@@ -2677,6 +2729,7 @@
         "year": 2026
       },
       "date_added": "2026-10-07T07:54:37-07:00",
+      "folder_id": 1,
       "id": 38519358,
       "instance_id": 2191736967,
       "rating": 0
@@ -2739,6 +2792,7 @@
         "year": 2013
       },
       "date_added": "2014-06-22T19:30:00-07:00",
+      "folder_id": 8123655,
       "id": 4840230,
       "instance_id": 107677507,
       "rating": 0
@@ -2791,6 +2845,7 @@
         "year": 2011
       },
       "date_added": "2024-12-23T01:32:03-08:00",
+      "folder_id": 8123655,
       "id": 2852283,
       "instance_id": 1872260013,
       "rating": 0
@@ -2845,6 +2900,7 @@
         "year": 2026
       },
       "date_added": "2026-08-12T22:28:06-07:00",
+      "folder_id": 1,
       "id": 36562312,
       "instance_id": 2173317415,
       "rating": 0
@@ -2899,6 +2955,7 @@
         "year": 2026
       },
       "date_added": "2026-10-31T11:55:18-07:00",
+      "folder_id": 1,
       "id": 38852727,
       "instance_id": 2199811896,
       "rating": 0
@@ -2954,6 +3011,7 @@
         "year": 2021
       },
       "date_added": "2025-01-06T09:53:27-08:00",
+      "folder_id": 1,
       "id": 18311800,
       "instance_id": 1889629476,
       "rating": 0
@@ -3007,6 +3065,7 @@
         "year": 2014
       },
       "date_added": "2014-08-27T20:18:56-07:00",
+      "folder_id": 8123655,
       "id": 5921356,
       "instance_id": 107677524,
       "rating": 0
@@ -3064,6 +3123,7 @@
         "year": 2010
       },
       "date_added": "2026-07-05T13:30:30-07:00",
+      "folder_id": 1,
       "id": 2114949,
       "instance_id": 2161370132,
       "rating": 0
@@ -3119,6 +3179,7 @@
         "year": 2026
       },
       "date_added": "2026-10-06T23:39:27-07:00",
+      "folder_id": 1,
       "id": 38555352,
       "instance_id": 2191644076,
       "rating": 0
@@ -3180,6 +3241,7 @@
         "year": 2007
       },
       "date_added": "2024-12-23T01:55:51-08:00",
+      "folder_id": 8123655,
       "id": 1158937,
       "instance_id": 1872271032,
       "rating": 0
@@ -3233,6 +3295,7 @@
         "year": 2011
       },
       "date_added": "2015-04-13T17:54:30-07:00",
+      "folder_id": 8123655,
       "id": 2898816,
       "instance_id": 126689020,
       "rating": 0
@@ -3287,6 +3350,7 @@
         "year": 2015
       },
       "date_added": "2026-07-06T13:27:17-07:00",
+      "folder_id": 1,
       "id": 6544030,
       "instance_id": 2161659289,
       "rating": 0
@@ -3344,6 +3408,7 @@
         "year": 2023
       },
       "date_added": "2026-06-12T04:08:08-07:00",
+      "folder_id": 1,
       "id": 26119607,
       "instance_id": 2154310193,
       "rating": 0
@@ -3396,6 +3461,7 @@
         "year": 2013
       },
       "date_added": "2015-04-27T15:52:26-07:00",
+      "folder_id": 8123655,
       "id": 4313528,
       "instance_id": 128069241,
       "rating": 0
@@ -3460,6 +3526,7 @@
         "year": 2016
       },
       "date_added": "2024-12-22T07:50:58-08:00",
+      "folder_id": 8123655,
       "id": 9052009,
       "instance_id": 1871548746,
       "rating": 0
@@ -3517,6 +3584,7 @@
         "year": 2013
       },
       "date_added": "2024-12-21T07:02:32-08:00",
+      "folder_id": 8123655,
       "id": 16250147,
       "instance_id": 1870452738,
       "rating": 0
@@ -3534,7 +3602,7 @@
             "tracks": ""
           }
         ],
-        "cover_image": "https://i.discogs.com/6yz95JgxOCaiFrRcP4QFGurnRbtO2lNTMq6zL7Wxa5I/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzM1/MTMtMTM1MTAzMDc0/Ni0zMzk1LmpwZWc.jpeg",
+        "cover_image": "https://i.discogs.com/uIJHiHdBZoNFKkEnwdgzPvekNu5M2miyfypNJz8WLRw/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzM1/MTMtMTM1MTAzMDc0/OC00MDk1LmpwZWc.jpeg",
         "formats": [
           {
             "descriptions": [
@@ -3567,13 +3635,24 @@
           "Deep House",
           "House"
         ],
-        "thumb": "https://i.discogs.com/fyNE6tsuKP4uqaPsTDYA9-2sPSY5x0wvdai6X4Mi9Nk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzM1/MTMtMTM1MTAzMDc0/Ni0zMzk1LmpwZWc.jpeg",
+        "thumb": "https://i.discogs.com/8brSu-iC2BDEclQrDxDzn2X5V-X9QEkaJBo5AEq64JA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NzM1/MTMtMTM1MTAzMDc0/OC00MDk1LmpwZWc.jpeg",
         "title": "Montage EP",
         "year": 2012
       },
       "date_added": "2016-11-13T11:31:35-08:00",
+      "folder_id": 8123655,
       "id": 3973513,
       "instance_id": 197382177,
+      "notes": [
+        {
+          "field_id": 1,
+          "value": "Near Mint (NM or M-)"
+        },
+        {
+          "field_id": 2,
+          "value": "Mint (M)"
+        }
+      ],
       "rating": 0
     },
     {
@@ -3639,6 +3718,7 @@
         "year": 2020
       },
       "date_added": "2026-08-02T03:03:13-07:00",
+      "folder_id": 1,
       "id": 14822524,
       "instance_id": 2169781664,
       "rating": 0
@@ -3702,6 +3782,7 @@
         "year": 2014
       },
       "date_added": "2014-07-15T06:13:31-07:00",
+      "folder_id": 8123655,
       "id": 5394320,
       "instance_id": 107677512,
       "rating": 0
@@ -3757,6 +3838,7 @@
         "year": 2011
       },
       "date_added": "2015-05-04T12:40:04-07:00",
+      "folder_id": 8123655,
       "id": 2922500,
       "instance_id": 128718862,
       "rating": 0
@@ -3809,6 +3891,7 @@
         "year": 2013
       },
       "date_added": "2015-04-27T15:52:05-07:00",
+      "folder_id": 8123655,
       "id": 4751775,
       "instance_id": 128069205,
       "rating": 0
@@ -3862,6 +3945,7 @@
         "year": 2013
       },
       "date_added": "2014-08-17T12:42:11-07:00",
+      "folder_id": 8123655,
       "id": 4692736,
       "instance_id": 107677504,
       "rating": 0
@@ -3916,6 +4000,7 @@
         "year": 2013
       },
       "date_added": "2015-06-01T12:03:52-07:00",
+      "folder_id": 8123655,
       "id": 5093477,
       "instance_id": 131314904,
       "rating": 0
@@ -3969,6 +4054,7 @@
         "year": 2014
       },
       "date_added": "2026-08-02T03:00:29-07:00",
+      "folder_id": 1,
       "id": 5891755,
       "instance_id": 2169781093,
       "rating": 0
@@ -4024,6 +4110,7 @@
         "year": 2025
       },
       "date_added": "2026-06-29T02:51:27-07:00",
+      "folder_id": 1,
       "id": 34683561,
       "instance_id": 2159432376,
       "rating": 0
@@ -4079,6 +4166,7 @@
         "year": 2001
       },
       "date_added": "2017-02-20T14:10:51-08:00",
+      "folder_id": 8123655,
       "id": 80822,
       "instance_id": 214955347,
       "rating": 0
@@ -4134,6 +4222,7 @@
         "year": 2017
       },
       "date_added": "2017-07-28T19:36:50-07:00",
+      "folder_id": 8123655,
       "id": 10264223,
       "instance_id": 242044183,
       "rating": 0
@@ -4190,6 +4279,7 @@
         "year": 2011
       },
       "date_added": "2024-12-21T07:29:17-08:00",
+      "folder_id": 8123655,
       "id": 3135676,
       "instance_id": 1870481340,
       "rating": 0
@@ -4245,6 +4335,7 @@
         "year": 2014
       },
       "date_added": "2015-07-28T21:50:49-07:00",
+      "folder_id": 8123655,
       "id": 5793996,
       "instance_id": 136304020,
       "rating": 0
@@ -4298,6 +4389,7 @@
         "year": 2026
       },
       "date_added": "2026-10-07T07:24:19-07:00",
+      "folder_id": 1,
       "id": 37437525,
       "instance_id": 2191728266,
       "rating": 0
@@ -4319,7 +4411,8 @@
         "formats": [
           {
             "descriptions": [
-              "12\""
+              "12\"",
+              "Reissue"
             ],
             "name": "Vinyl",
             "qty": "1"
@@ -4351,6 +4444,7 @@
         "year": 2026
       },
       "date_added": "2026-08-02T03:05:57-07:00",
+      "folder_id": 1,
       "id": 37474941,
       "instance_id": 2169782273,
       "rating": 0
@@ -4415,6 +4509,7 @@
         "year": 2013
       },
       "date_added": "2024-12-23T01:26:12-08:00",
+      "folder_id": 8123655,
       "id": 23419214,
       "instance_id": 1872257091,
       "rating": 0
@@ -4471,6 +4566,7 @@
         "year": 2026
       },
       "date_added": "2026-08-26T13:13:27-07:00",
+      "folder_id": 1,
       "id": 38047491,
       "instance_id": 2177933245,
       "rating": 0
@@ -4525,6 +4621,7 @@
         "year": 2016
       },
       "date_added": "2024-12-22T08:12:36-08:00",
+      "folder_id": 8123655,
       "id": 9480576,
       "instance_id": 1871572374,
       "rating": 0
@@ -4582,6 +4679,7 @@
         "year": 2023
       },
       "date_added": "2026-10-19T08:58:49-07:00",
+      "folder_id": 1,
       "id": 26142890,
       "instance_id": 2195823484,
       "rating": 0
@@ -4638,6 +4736,7 @@
         "year": 2026
       },
       "date_added": "2026-10-11T09:31:20-07:00",
+      "folder_id": 1,
       "id": 36759073,
       "instance_id": 2193158777,
       "rating": 0
@@ -4693,6 +4792,7 @@
         "year": 2016
       },
       "date_added": "2016-07-02T13:39:05-07:00",
+      "folder_id": 8123655,
       "id": 7945375,
       "instance_id": 178244355,
       "rating": 0
@@ -4752,6 +4852,7 @@
         "year": 2020
       },
       "date_added": "2026-08-26T12:55:41-07:00",
+      "folder_id": 1,
       "id": 15346194,
       "instance_id": 2177927837,
       "rating": 0
@@ -4807,6 +4908,7 @@
         "year": 2016
       },
       "date_added": "2016-09-05T08:13:46-07:00",
+      "folder_id": 8123655,
       "id": 8436733,
       "instance_id": 186865000,
       "rating": 0
@@ -4871,6 +4973,7 @@
         "year": 2026
       },
       "date_added": "2026-10-07T07:35:50-07:00",
+      "folder_id": 1,
       "id": 38565939,
       "instance_id": 2191731601,
       "rating": 0
@@ -4925,6 +5028,7 @@
         "year": 1976
       },
       "date_added": "2024-12-23T02:03:58-08:00",
+      "folder_id": 8123655,
       "id": 5022074,
       "instance_id": 1872274689,
       "rating": 0
@@ -4982,6 +5086,7 @@
         "year": 2025
       },
       "date_added": "2026-10-07T07:47:13-07:00",
+      "folder_id": 1,
       "id": 35948398,
       "instance_id": 2191734949,
       "rating": 0
@@ -5040,8 +5145,19 @@
         "year": 2016
       },
       "date_added": "2016-11-13T11:31:35-08:00",
+      "folder_id": 8123655,
       "id": 8288128,
       "instance_id": 197382175,
+      "notes": [
+        {
+          "field_id": 1,
+          "value": "Mint (M)"
+        },
+        {
+          "field_id": 2,
+          "value": "Mint (M)"
+        }
+      ],
       "rating": 0
     },
     {
@@ -5096,6 +5212,7 @@
         "year": 2017
       },
       "date_added": "2017-03-04T12:25:32-08:00",
+      "folder_id": 8123655,
       "id": 9676214,
       "instance_id": 217231796,
       "rating": 0
@@ -5152,6 +5269,7 @@
         "year": 2017
       },
       "date_added": "2017-02-05T10:48:29-08:00",
+      "folder_id": 8123655,
       "id": 9460146,
       "instance_id": 211995918,
       "rating": 0
@@ -5206,6 +5324,7 @@
         "year": 2007
       },
       "date_added": "2015-04-13T17:55:21-07:00",
+      "folder_id": 8123655,
       "id": 988046,
       "instance_id": 126689126,
       "rating": 0
@@ -5260,6 +5379,7 @@
         "year": 2013
       },
       "date_added": "2014-06-10T10:32:38-07:00",
+      "folder_id": 8123655,
       "id": 4982443,
       "instance_id": 107677509,
       "rating": 0
@@ -5316,6 +5436,7 @@
         "year": 2014
       },
       "date_added": "2014-07-10T06:50:07-07:00",
+      "folder_id": 8123655,
       "id": 5862149,
       "instance_id": 107677520,
       "rating": 0
@@ -5374,6 +5495,7 @@
         "year": 2017
       },
       "date_added": "2024-12-22T08:44:13-08:00",
+      "folder_id": 8123655,
       "id": 11324566,
       "instance_id": 1871605989,
       "rating": 0
@@ -5428,6 +5550,7 @@
         "year": 2024
       },
       "date_added": "2025-01-17T00:06:48-08:00",
+      "folder_id": 1,
       "id": 30307241,
       "instance_id": 1901656644,
       "rating": 0
@@ -5481,6 +5604,7 @@
         "year": 1988
       },
       "date_added": "2015-07-28T21:45:12-07:00",
+      "folder_id": 8123655,
       "id": 25559,
       "instance_id": 136303633,
       "rating": 0
@@ -5536,6 +5660,7 @@
         "year": 1993
       },
       "date_added": "2015-06-19T20:10:10-07:00",
+      "folder_id": 8123655,
       "id": 145242,
       "instance_id": 132898873,
       "rating": 0
@@ -5590,6 +5715,7 @@
         "year": 2014
       },
       "date_added": "2014-07-10T06:50:42-07:00",
+      "folder_id": 8123655,
       "id": 5825161,
       "instance_id": 107677519,
       "rating": 0
@@ -5645,6 +5771,7 @@
         "year": 2015
       },
       "date_added": "2024-12-30T13:53:17-08:00",
+      "folder_id": 1,
       "id": 7804594,
       "instance_id": 1881146061,
       "rating": 0
@@ -5710,6 +5837,7 @@
         "year": 2018
       },
       "date_added": "2026-09-05T10:27:18-07:00",
+      "folder_id": 1,
       "id": 11881353,
       "instance_id": 2181223413,
       "rating": 0
@@ -5768,6 +5896,7 @@
         "year": 2021
       },
       "date_added": "2026-06-12T04:07:07-07:00",
+      "folder_id": 1,
       "id": 19680670,
       "instance_id": 2154310013,
       "rating": 0
@@ -5832,6 +5961,7 @@
         "year": 2025
       },
       "date_added": "2026-06-12T04:07:36-07:00",
+      "folder_id": 1,
       "id": 35142857,
       "instance_id": 2154310087,
       "rating": 0
@@ -5888,6 +6018,7 @@
         "year": 2011
       },
       "date_added": "2014-08-03T11:37:56-07:00",
+      "folder_id": 8123655,
       "id": 2697611,
       "instance_id": 107677495,
       "rating": 0
@@ -5944,6 +6075,7 @@
         "year": 2011
       },
       "date_added": "2014-08-03T11:38:04-07:00",
+      "folder_id": 8123655,
       "id": 3191666,
       "instance_id": 107677498,
       "rating": 0
@@ -6000,6 +6132,7 @@
         "year": 2012
       },
       "date_added": "2014-08-03T11:38:15-07:00",
+      "folder_id": 8123655,
       "id": 3940814,
       "instance_id": 107677499,
       "rating": 0
@@ -6054,6 +6187,7 @@
         "year": 2013
       },
       "date_added": "2014-07-10T06:49:52-07:00",
+      "folder_id": 8123655,
       "id": 4662743,
       "instance_id": 107677503,
       "rating": 0
@@ -6110,6 +6244,7 @@
         "year": 2015
       },
       "date_added": "2015-03-23T07:31:50-07:00",
+      "folder_id": 8123655,
       "id": 6793871,
       "instance_id": 124661812,
       "rating": 0
@@ -6164,6 +6299,7 @@
         "year": 2011
       },
       "date_added": "2026-10-19T08:58:32-07:00",
+      "folder_id": 1,
       "id": 3183101,
       "instance_id": 2195823393,
       "rating": 0
@@ -6217,6 +6353,7 @@
         "year": 2005
       },
       "date_added": "2015-04-13T18:02:30-07:00",
+      "folder_id": 8123655,
       "id": 464501,
       "instance_id": 126689862,
       "rating": 0
@@ -6269,8 +6406,15 @@
         "year": 2026
       },
       "date_added": "2026-06-05T08:15:47-07:00",
+      "folder_id": 1,
       "id": 36917676,
       "instance_id": 2152144308,
+      "notes": [
+        {
+          "field_id": 1,
+          "value": "Near Mint (NM or M-)"
+        }
+      ],
       "rating": 0
     },
     {
@@ -6322,6 +6466,7 @@
         "year": 2013
       },
       "date_added": "2015-05-26T11:51:27-07:00",
+      "folder_id": 8123655,
       "id": 4528578,
       "instance_id": 130751059,
       "rating": 0
@@ -6378,6 +6523,7 @@
         "year": 2026
       },
       "date_added": "2026-06-12T04:05:57-07:00",
+      "folder_id": 1,
       "id": 37325526,
       "instance_id": 2154309800,
       "rating": 0
@@ -6440,6 +6586,7 @@
         "year": 2002
       },
       "date_added": "2025-01-06T09:55:09-08:00",
+      "folder_id": 1,
       "id": 42683,
       "instance_id": 1889631654,
       "rating": 0
@@ -6495,6 +6642,7 @@
         "year": 2016
       },
       "date_added": "2024-12-25T02:35:13-08:00",
+      "folder_id": 1,
       "id": 8587981,
       "instance_id": 1874131236,
       "rating": 0
@@ -6549,6 +6697,7 @@
         "year": 2014
       },
       "date_added": "2026-07-05T13:30:32-07:00",
+      "folder_id": 1,
       "id": 5531811,
       "instance_id": 2161370149,
       "rating": 0
@@ -6603,6 +6752,7 @@
         "year": 2013
       },
       "date_added": "2014-06-19T12:20:37-07:00",
+      "folder_id": 8123655,
       "id": 5073667,
       "instance_id": 107677511,
       "rating": 0
@@ -6660,6 +6810,7 @@
         "year": 2019
       },
       "date_added": "2026-10-19T08:58:24-07:00",
+      "folder_id": 1,
       "id": 14036777,
       "instance_id": 2195823341,
       "rating": 0
@@ -6714,6 +6865,7 @@
         "year": 2014
       },
       "date_added": "2025-01-04T04:56:14-08:00",
+      "folder_id": 1,
       "id": 5895523,
       "instance_id": 1886473614,
       "rating": 0
@@ -6776,6 +6928,7 @@
         "year": 2010
       },
       "date_added": "2024-12-23T01:29:43-08:00",
+      "folder_id": 8123655,
       "id": 2181827,
       "instance_id": 1872258777,
       "rating": 0
@@ -6833,6 +6986,7 @@
         "year": 2026
       },
       "date_added": "2026-10-06T23:38:49-07:00",
+      "folder_id": 1,
       "id": 36226393,
       "instance_id": 2191644020,
       "rating": 0
@@ -6889,6 +7043,7 @@
         "year": 2022
       },
       "date_added": "2026-08-12T22:27:34-07:00",
+      "folder_id": 1,
       "id": 21104866,
       "instance_id": 2173317363,
       "rating": 0
@@ -6942,6 +7097,7 @@
         "year": 2009
       },
       "date_added": "2015-03-23T07:32:13-07:00",
+      "folder_id": 8123655,
       "id": 1603455,
       "instance_id": 124661827,
       "rating": 0
@@ -6999,6 +7155,7 @@
         "year": 2015
       },
       "date_added": "2015-05-08T14:43:30-07:00",
+      "folder_id": 8123655,
       "id": 6628547,
       "instance_id": 129073192,
       "rating": 0
@@ -7057,6 +7214,7 @@
         "year": 2015
       },
       "date_added": "2015-05-08T14:43:13-07:00",
+      "folder_id": 8123655,
       "id": 6641145,
       "instance_id": 129073173,
       "rating": 0
@@ -7114,6 +7272,7 @@
         "year": 2012
       },
       "date_added": "2015-04-27T15:52:12-07:00",
+      "folder_id": 8123655,
       "id": 3712203,
       "instance_id": 128069220,
       "rating": 0
@@ -7168,6 +7327,7 @@
         "year": 2014
       },
       "date_added": "2014-11-11T19:22:20-08:00",
+      "folder_id": 8123655,
       "id": 5930998,
       "instance_id": 112718397,
       "rating": 0
@@ -7224,6 +7384,7 @@
         "year": 2022
       },
       "date_added": "2026-09-05T10:26:09-07:00",
+      "folder_id": 1,
       "id": 25296055,
       "instance_id": 2181222935,
       "rating": 0
@@ -7277,6 +7438,7 @@
         "year": 2024
       },
       "date_added": "2026-08-02T01:21:44-07:00",
+      "folder_id": 1,
       "id": 32551566,
       "instance_id": 2169759802,
       "rating": 0
@@ -7331,6 +7493,7 @@
         "year": 2025
       },
       "date_added": "2026-08-02T01:22:14-07:00",
+      "folder_id": 1,
       "id": 35463526,
       "instance_id": 2169760048,
       "rating": 0
@@ -7385,6 +7548,7 @@
         "year": 2026
       },
       "date_added": "2026-08-02T01:22:35-07:00",
+      "folder_id": 1,
       "id": 37550754,
       "instance_id": 2169760116,
       "rating": 0
@@ -7443,6 +7607,7 @@
         "year": 2018
       },
       "date_added": "2024-12-23T01:56:24-08:00",
+      "folder_id": 8123655,
       "id": 11269656,
       "instance_id": 1872271272,
       "rating": 0
@@ -7498,6 +7663,7 @@
         "year": 2017
       },
       "date_added": "2017-02-05T10:49:33-08:00",
+      "folder_id": 8123655,
       "id": 9325848,
       "instance_id": 211996148,
       "rating": 0
@@ -7552,6 +7718,7 @@
         "year": 2006
       },
       "date_added": "2024-12-23T01:23:39-08:00",
+      "folder_id": 8123655,
       "id": 720517,
       "instance_id": 1872256026,
       "rating": 0
@@ -7605,6 +7772,7 @@
         "year": 2026
       },
       "date_added": "2026-09-17T07:25:47-07:00",
+      "folder_id": 1,
       "id": 36825169,
       "instance_id": 2185153729,
       "rating": 0
@@ -7659,6 +7827,7 @@
         "year": 2008
       },
       "date_added": "2024-12-30T13:53:49-08:00",
+      "folder_id": 1,
       "id": 1202835,
       "instance_id": 1881146880,
       "rating": 0
@@ -7713,6 +7882,7 @@
         "year": 2008
       },
       "date_added": "2014-06-10T10:30:56-07:00",
+      "folder_id": 8123655,
       "id": 1487139,
       "instance_id": 107677487,
       "rating": 0
@@ -7766,6 +7936,7 @@
         "year": 2009
       },
       "date_added": "2014-06-10T10:31:07-07:00",
+      "folder_id": 8123655,
       "id": 1852237,
       "instance_id": 107677488,
       "rating": 0
@@ -7821,6 +7992,7 @@
         "year": 2013
       },
       "date_added": "2015-02-17T07:54:42-08:00",
+      "folder_id": 8123655,
       "id": 4271504,
       "instance_id": 121362216,
       "rating": 0
@@ -7876,6 +8048,7 @@
         "year": 2014
       },
       "date_added": "2014-06-22T19:30:25-07:00",
+      "folder_id": 8123655,
       "id": 5624672,
       "instance_id": 107677517,
       "rating": 0
@@ -7930,8 +8103,19 @@
         "year": 2013
       },
       "date_added": "2014-06-10T10:32:44-07:00",
+      "folder_id": 8123655,
       "id": 4880680,
       "instance_id": 107677508,
+      "notes": [
+        {
+          "field_id": 1,
+          "value": "Mint (M)"
+        },
+        {
+          "field_id": 2,
+          "value": "Generic"
+        }
+      ],
       "rating": 0
     },
     {
@@ -7984,6 +8168,7 @@
         "year": 2025
       },
       "date_added": "2026-08-26T13:01:14-07:00",
+      "folder_id": 1,
       "id": 34926755,
       "instance_id": 2177929555,
       "rating": 0
@@ -8037,6 +8222,7 @@
         "year": 2026
       },
       "date_added": "2026-08-26T13:00:38-07:00",
+      "folder_id": 1,
       "id": 37136652,
       "instance_id": 2177929385,
       "rating": 0
@@ -8093,6 +8279,7 @@
         "year": 2017
       },
       "date_added": "2017-07-28T19:40:44-07:00",
+      "folder_id": 8123655,
       "id": 10568286,
       "instance_id": 242044799,
       "rating": 0
@@ -8149,6 +8336,7 @@
         "year": 2009
       },
       "date_added": "2026-08-02T02:59:35-07:00",
+      "folder_id": 1,
       "id": 1857765,
       "instance_id": 2169780892,
       "rating": 0
@@ -8206,6 +8394,7 @@
         "year": 2015
       },
       "date_added": "2015-08-06T11:44:01-07:00",
+      "folder_id": 8123655,
       "id": 7041848,
       "instance_id": 137055748,
       "rating": 0
@@ -8261,6 +8450,7 @@
         "year": 2014
       },
       "date_added": "2014-06-18T13:42:33-07:00",
+      "folder_id": 8123655,
       "id": 5606415,
       "instance_id": 107677516,
       "rating": 0
@@ -8326,6 +8516,7 @@
         "year": 2015
       },
       "date_added": "2015-05-08T14:44:16-07:00",
+      "folder_id": 8123655,
       "id": 6704275,
       "instance_id": 129073243,
       "rating": 0
@@ -8393,6 +8584,7 @@
         "year": 2016
       },
       "date_added": "2016-12-01T17:47:49-08:00",
+      "folder_id": 8123655,
       "id": 9041484,
       "instance_id": 200230156,
       "rating": 0
@@ -8448,6 +8640,7 @@
         "year": 2017
       },
       "date_added": "2017-07-28T19:40:10-07:00",
+      "folder_id": 8123655,
       "id": 10416919,
       "instance_id": 242044711,
       "rating": 0
@@ -8502,6 +8695,7 @@
         "year": 1999
       },
       "date_added": "2017-08-01T16:12:04-07:00",
+      "folder_id": 8123655,
       "id": 188879,
       "instance_id": 242689251,
       "rating": 0
@@ -8559,6 +8753,7 @@
         "year": 2018
       },
       "date_added": "2026-10-07T07:51:10-07:00",
+      "folder_id": 1,
       "id": 38345787,
       "instance_id": 2191735989,
       "rating": 0
@@ -8613,6 +8808,7 @@
         "year": 1998
       },
       "date_added": "2024-12-30T13:52:33-08:00",
+      "folder_id": 1,
       "id": 21960,
       "instance_id": 1881145038,
       "rating": 0
@@ -8666,6 +8862,7 @@
         "year": 1999
       },
       "date_added": "2024-12-30T13:52:59-08:00",
+      "folder_id": 1,
       "id": 47024,
       "instance_id": 1881145701,
       "rating": 0
@@ -8724,6 +8921,7 @@
         "year": 2014
       },
       "date_added": "2015-07-28T21:55:52-07:00",
+      "folder_id": 8123655,
       "id": 6302851,
       "instance_id": 136304401,
       "rating": 0
@@ -8779,6 +8977,7 @@
         "year": 2005
       },
       "date_added": "2014-06-20T13:49:32-07:00",
+      "folder_id": 8123655,
       "id": 549119,
       "instance_id": 107677484,
       "rating": 0
@@ -8834,6 +9033,7 @@
         "year": 2018
       },
       "date_added": "2026-07-05T13:30:35-07:00",
+      "folder_id": 1,
       "id": 11636825,
       "instance_id": 2161370163,
       "rating": 0
@@ -8888,6 +9088,7 @@
         "year": 2011
       },
       "date_added": "2015-05-30T16:43:37-07:00",
+      "folder_id": 8123655,
       "id": 4278109,
       "instance_id": 131136344,
       "rating": 0
@@ -8943,6 +9144,7 @@
         "year": 2014
       },
       "date_added": "2014-08-07T18:20:40-07:00",
+      "folder_id": 8123655,
       "id": 5782200,
       "instance_id": 107677518,
       "rating": 0
@@ -9000,6 +9202,7 @@
         "year": 2016
       },
       "date_added": "2016-08-21T08:51:28-07:00",
+      "folder_id": 8123655,
       "id": 7746490,
       "instance_id": 184675296,
       "rating": 0
@@ -9055,6 +9258,7 @@
         "year": 2016
       },
       "date_added": "2016-09-05T08:14:09-07:00",
+      "folder_id": 8123655,
       "id": 8544035,
       "instance_id": 186865020,
       "rating": 0
@@ -9111,6 +9315,7 @@
         "year": 2024
       },
       "date_added": "2024-12-21T07:05:02-08:00",
+      "folder_id": 8123655,
       "id": 30329432,
       "instance_id": 1870455225,
       "rating": 0
@@ -9167,6 +9372,7 @@
         "year": 2018
       },
       "date_added": "2026-10-19T08:58:37-07:00",
+      "folder_id": 1,
       "id": 11951513,
       "instance_id": 2195823427,
       "rating": 0
@@ -9222,6 +9428,7 @@
         "year": 2013
       },
       "date_added": "2024-12-21T07:05:41-08:00",
+      "folder_id": 8123655,
       "id": 4287828,
       "instance_id": 1870455909,
       "rating": 0
@@ -9278,6 +9485,7 @@
         "year": 2026
       },
       "date_added": "2026-10-07T07:59:26-07:00",
+      "folder_id": 1,
       "id": 37653564,
       "instance_id": 2191738344,
       "rating": 0
@@ -9332,6 +9540,7 @@
         "year": 2013
       },
       "date_added": "2024-12-23T01:34:55-08:00",
+      "folder_id": 8123655,
       "id": 4207185,
       "instance_id": 1872261429,
       "rating": 0
@@ -9386,6 +9595,7 @@
         "year": 2013
       },
       "date_added": "2015-04-13T12:16:08-07:00",
+      "folder_id": 8123655,
       "id": 4649072,
       "instance_id": 126661955,
       "rating": 0
@@ -9443,6 +9653,7 @@
         "year": 2026
       },
       "date_added": "2026-10-06T23:38:00-07:00",
+      "folder_id": 1,
       "id": 38502699,
       "instance_id": 2191643944,
       "rating": 0
@@ -9497,6 +9708,7 @@
         "year": 2021
       },
       "date_added": "2024-12-21T07:22:23-08:00",
+      "folder_id": 8123655,
       "id": 17360119,
       "instance_id": 1870473852,
       "rating": 0
@@ -9552,6 +9764,7 @@
         "year": 2024
       },
       "date_added": "2024-12-21T07:22:08-08:00",
+      "folder_id": 8123655,
       "id": 32419395,
       "instance_id": 1870473573,
       "rating": 0
@@ -9606,6 +9819,7 @@
         "year": 1997
       },
       "date_added": "2026-08-26T12:30:08-07:00",
+      "folder_id": 1,
       "id": 42457,
       "instance_id": 2177919897,
       "rating": 0
@@ -9658,6 +9872,7 @@
         "year": 2025
       },
       "date_added": "2026-10-07T07:16:05-07:00",
+      "folder_id": 1,
       "id": 34763960,
       "instance_id": 2191726052,
       "rating": 0
@@ -9713,6 +9928,7 @@
         "year": 1979
       },
       "date_added": "2024-12-23T02:01:47-08:00",
+      "folder_id": 8123655,
       "id": 1418582,
       "instance_id": 1872273678,
       "rating": 0
@@ -9771,6 +9987,7 @@
         "year": 1977
       },
       "date_added": "2024-12-23T02:01:28-08:00",
+      "folder_id": 8123655,
       "id": 1418563,
       "instance_id": 1872273543,
       "rating": 0
@@ -9835,6 +10052,7 @@
         "year": 2021
       },
       "date_added": "2024-12-21T07:14:32-08:00",
+      "folder_id": 8123655,
       "id": 21190645,
       "instance_id": 1870465293,
       "rating": 0
@@ -9890,6 +10108,7 @@
         "year": 2024
       },
       "date_added": "2024-12-21T07:15:20-08:00",
+      "folder_id": 8123655,
       "id": 30771591,
       "instance_id": 1870466115,
       "rating": 0
@@ -9945,6 +10164,7 @@
         "year": 2025
       },
       "date_added": "2025-03-18T01:14:23-07:00",
+      "folder_id": 1,
       "id": 33052089,
       "instance_id": 1967604638,
       "rating": 0
@@ -10009,6 +10229,7 @@
         "year": 2002
       },
       "date_added": "2014-08-15T13:49:31-07:00",
+      "folder_id": 8123655,
       "id": 96307,
       "instance_id": 107677483,
       "rating": 0
@@ -10064,6 +10285,7 @@
         "year": 2023
       },
       "date_added": "2025-01-17T00:08:51-08:00",
+      "folder_id": 1,
       "id": 26087443,
       "instance_id": 1901657319,
       "rating": 0
@@ -10117,6 +10339,7 @@
         "year": 1999
       },
       "date_added": "2026-08-26T12:44:58-07:00",
+      "folder_id": 1,
       "id": 53944,
       "instance_id": 2177924699,
       "rating": 0
@@ -10174,6 +10397,7 @@
         "year": 2014
       },
       "date_added": "2014-08-20T10:50:20-07:00",
+      "folder_id": 8123655,
       "id": 6002433,
       "instance_id": 107677527,
       "rating": 0
@@ -10226,6 +10450,7 @@
         "year": 1972
       },
       "date_added": "2024-12-23T02:03:34-08:00",
+      "folder_id": 8123655,
       "id": 2872709,
       "instance_id": 1872274536,
       "rating": 0
@@ -10281,6 +10506,7 @@
         "year": 1994
       },
       "date_added": "2026-08-26T12:42:27-07:00",
+      "folder_id": 1,
       "id": 42765,
       "instance_id": 2177923894,
       "rating": 0
@@ -10345,6 +10571,7 @@
         "year": 2025
       },
       "date_added": "2026-10-07T07:20:10-07:00",
+      "folder_id": 1,
       "id": 35975998,
       "instance_id": 2191727138,
       "rating": 0
@@ -10417,6 +10644,7 @@
         "year": 2018
       },
       "date_added": "2026-10-19T08:58:40-07:00",
+      "folder_id": 1,
       "id": 11565879,
       "instance_id": 2195823443,
       "rating": 0
@@ -10471,6 +10699,7 @@
         "year": 2021
       },
       "date_added": "2026-10-19T08:58:22-07:00",
+      "folder_id": 1,
       "id": 17616133,
       "instance_id": 2195823328,
       "rating": 0
@@ -10562,6 +10791,7 @@
         "year": 2017
       },
       "date_added": "2017-07-28T19:41:59-07:00",
+      "folder_id": 8123655,
       "id": 10588866,
       "instance_id": 242044996,
       "rating": 0
@@ -10623,6 +10853,7 @@
         "year": 2011
       },
       "date_added": "2015-05-30T16:43:09-07:00",
+      "folder_id": 8123655,
       "id": 2929397,
       "instance_id": 131136294,
       "rating": 0
@@ -10678,6 +10909,7 @@
         "year": 2001
       },
       "date_added": "2017-01-12T10:45:19-08:00",
+      "folder_id": 8123655,
       "id": 661168,
       "instance_id": 207347339,
       "rating": 0
@@ -10732,6 +10964,7 @@
         "year": 2020
       },
       "date_added": "2026-10-19T08:58:45-07:00",
+      "folder_id": 1,
       "id": 15959109,
       "instance_id": 2195823463,
       "rating": 0
@@ -10789,6 +11022,7 @@
         "year": 2012
       },
       "date_added": "2015-04-13T17:53:43-07:00",
+      "folder_id": 8123655,
       "id": 3442745,
       "instance_id": 126688948,
       "rating": 0
@@ -10843,6 +11077,7 @@
         "year": 2011
       },
       "date_added": "2016-09-13T21:21:08-07:00",
+      "folder_id": 8123655,
       "id": 2717435,
       "instance_id": 188097391,
       "rating": 0
@@ -10906,6 +11141,7 @@
         "year": 2013
       },
       "date_added": "2014-06-22T18:15:08-07:00",
+      "folder_id": 8123655,
       "id": 4720239,
       "instance_id": 107677505,
       "rating": 0
@@ -10963,6 +11199,7 @@
         "year": 2024
       },
       "date_added": "2024-12-21T07:03:07-08:00",
+      "folder_id": 8123655,
       "id": 29938576,
       "instance_id": 1870453347,
       "rating": 0
@@ -11018,6 +11255,7 @@
         "year": 2018
       },
       "date_added": "2026-09-14T00:12:45-07:00",
+      "folder_id": 1,
       "id": 12615280,
       "instance_id": 2184181502,
       "rating": 0
@@ -11072,6 +11310,7 @@
         "year": 2026
       },
       "date_added": "2026-10-06T23:40:21-07:00",
+      "folder_id": 1,
       "id": 38469186,
       "instance_id": 2191644164,
       "rating": 0
@@ -11129,6 +11368,7 @@
         "year": 2024
       },
       "date_added": "2026-08-02T03:02:06-07:00",
+      "folder_id": 1,
       "id": 30206147,
       "instance_id": 2169781432,
       "rating": 0
@@ -11208,6 +11448,7 @@
         "year": 2023
       },
       "date_added": "2024-12-23T01:58:31-08:00",
+      "folder_id": 8123655,
       "id": 28360759,
       "instance_id": 1872272127,
       "rating": 0
@@ -11265,6 +11506,7 @@
         "year": 2017
       },
       "date_added": "2017-07-28T19:42:38-07:00",
+      "folder_id": 8123655,
       "id": 10242975,
       "instance_id": 242045098,
       "rating": 0
@@ -11318,6 +11560,7 @@
         "year": 2012
       },
       "date_added": "2024-12-21T07:27:31-08:00",
+      "folder_id": 8123655,
       "id": 3660943,
       "instance_id": 1870479483,
       "rating": 0
@@ -11375,6 +11618,7 @@
         "year": 2023
       },
       "date_added": "2026-08-12T22:26:59-07:00",
+      "folder_id": 1,
       "id": 26789861,
       "instance_id": 2173317298,
       "rating": 0
@@ -11429,6 +11673,7 @@
         "year": 0
       },
       "date_added": "2017-02-09T10:10:17-08:00",
+      "folder_id": 8123655,
       "id": 995737,
       "instance_id": 212752930,
       "rating": 0
@@ -11486,8 +11731,15 @@
         "year": 2023
       },
       "date_added": "2026-06-05T08:12:09-07:00",
+      "folder_id": 1,
       "id": 27055320,
       "instance_id": 2152143177,
+      "notes": [
+        {
+          "field_id": 1,
+          "value": "Near Mint (NM or M-)"
+        }
+      ],
       "rating": 0
     },
     {
@@ -11543,6 +11795,7 @@
         "year": 2015
       },
       "date_added": "2015-03-14T12:21:24-07:00",
+      "folder_id": 8123655,
       "id": 6668941,
       "instance_id": 123799549,
       "rating": 0
@@ -11598,6 +11851,7 @@
         "year": 2011
       },
       "date_added": "2015-04-11T15:20:54-07:00",
+      "folder_id": 8123655,
       "id": 2766862,
       "instance_id": 126473305,
       "rating": 0
@@ -11653,6 +11907,7 @@
         "year": 2014
       },
       "date_added": "2014-08-03T11:37:33-07:00",
+      "folder_id": 8123655,
       "id": 5935290,
       "instance_id": 107677525,
       "rating": 0
@@ -11707,6 +11962,7 @@
         "year": 2025
       },
       "date_added": "2026-06-12T04:11:59-07:00",
+      "folder_id": 1,
       "id": 34807862,
       "instance_id": 2154310892,
       "rating": 0
@@ -11763,6 +12019,7 @@
         "year": 2013
       },
       "date_added": "2014-08-04T13:53:54-07:00",
+      "folder_id": 8123655,
       "id": 4400724,
       "instance_id": 107677501,
       "rating": 0
@@ -11816,6 +12073,7 @@
         "year": 2003
       },
       "date_added": "2015-04-24T17:07:49-07:00",
+      "folder_id": 8123655,
       "id": 196843,
       "instance_id": 127746175,
       "rating": 0
@@ -11875,6 +12133,7 @@
         "year": 2010
       },
       "date_added": "2015-03-13T07:27:07-07:00",
+      "folder_id": 8123655,
       "id": 2437848,
       "instance_id": 123692015,
       "rating": 0
@@ -11930,6 +12189,7 @@
         "year": 2010
       },
       "date_added": "2014-06-10T10:30:45-07:00",
+      "folder_id": 8123655,
       "id": 2173444,
       "instance_id": 107677491,
       "rating": 0
@@ -11987,6 +12247,7 @@
         "year": 2009
       },
       "date_added": "2014-08-03T11:38:48-07:00",
+      "folder_id": 8123655,
       "id": 1992948,
       "instance_id": 107677489,
       "rating": 0
@@ -12066,6 +12327,7 @@
         "year": 2016
       },
       "date_added": "2024-12-23T01:57:09-08:00",
+      "folder_id": 8123655,
       "id": 9484576,
       "instance_id": 1872271554,
       "rating": 0
@@ -12119,6 +12381,7 @@
         "year": 2019
       },
       "date_added": "2026-08-02T01:23:44-07:00",
+      "folder_id": 1,
       "id": 14576317,
       "instance_id": 2169760307,
       "rating": 0
@@ -12173,6 +12436,7 @@
         "year": 2021
       },
       "date_added": "2026-07-05T13:30:37-07:00",
+      "folder_id": 1,
       "id": 20398828,
       "instance_id": 2161370174,
       "rating": 0
@@ -12229,6 +12493,7 @@
         "year": 2022
       },
       "date_added": "2025-01-17T00:10:51-08:00",
+      "folder_id": 1,
       "id": 23267855,
       "instance_id": 1901657988,
       "rating": 0
@@ -12285,6 +12550,7 @@
         "year": 2011
       },
       "date_added": "2026-08-02T03:05:11-07:00",
+      "folder_id": 1,
       "id": 2903610,
       "instance_id": 2169782092,
       "rating": 0
@@ -12349,6 +12615,7 @@
         "year": 2024
       },
       "date_added": "2025-01-17T00:05:53-08:00",
+      "folder_id": 1,
       "id": 32215119,
       "instance_id": 1901656308,
       "rating": 0
@@ -12402,6 +12669,7 @@
         "year": 2007
       },
       "date_added": "2014-06-18T13:41:55-07:00",
+      "folder_id": 8123655,
       "id": 963477,
       "instance_id": 107677485,
       "rating": 0
@@ -12465,6 +12733,7 @@
         "year": 2015
       },
       "date_added": "2026-10-19T08:58:30-07:00",
+      "folder_id": 1,
       "id": 7076976,
       "instance_id": 2195823376,
       "rating": 0
@@ -12518,6 +12787,7 @@
         "year": 2023
       },
       "date_added": "2024-12-25T02:34:49-08:00",
+      "folder_id": 1,
       "id": 29208244,
       "instance_id": 1874130900,
       "rating": 0
@@ -12572,6 +12842,7 @@
         "year": 2024
       },
       "date_added": "2026-06-12T04:13:07-07:00",
+      "folder_id": 1,
       "id": 31289450,
       "instance_id": 2154311105,
       "rating": 0
@@ -12628,6 +12899,7 @@
         "year": 2025
       },
       "date_added": "2025-03-18T01:15:30-07:00",
+      "folder_id": 1,
       "id": 33278577,
       "instance_id": 1967605019,
       "rating": 0
@@ -12681,8 +12953,15 @@
         "year": 2018
       },
       "date_added": "2026-06-05T08:10:20-07:00",
+      "folder_id": 1,
       "id": 12324599,
       "instance_id": 2152142653,
+      "notes": [
+        {
+          "field_id": 1,
+          "value": "Very Good Plus (VG+)"
+        }
+      ],
       "rating": 0
     },
     {
@@ -12737,6 +13016,7 @@
         "year": 1997
       },
       "date_added": "2026-09-05T10:27:06-07:00",
+      "folder_id": 1,
       "id": 6463,
       "instance_id": 2181223331,
       "rating": 0
@@ -12794,6 +13074,7 @@
         "year": 2016
       },
       "date_added": "2016-09-14T07:56:07-07:00",
+      "folder_id": 8123655,
       "id": 8917638,
       "instance_id": 188138639,
       "rating": 0
@@ -12847,6 +13128,7 @@
         "year": 2001
       },
       "date_added": "2015-07-28T21:49:29-07:00",
+      "folder_id": 8123655,
       "id": 4215,
       "instance_id": 136303917,
       "rating": 0
@@ -12901,6 +13183,7 @@
         "year": 1999
       },
       "date_added": "2026-08-02T03:04:30-07:00",
+      "folder_id": 1,
       "id": 37029,
       "instance_id": 2169781930,
       "rating": 0
@@ -12957,6 +13240,7 @@
         "year": 2023
       },
       "date_added": "2024-12-21T07:13:40-08:00",
+      "folder_id": 8123655,
       "id": 29117761,
       "instance_id": 1870464360,
       "rating": 0
@@ -13011,6 +13295,7 @@
         "year": 2001
       },
       "date_added": "2015-03-30T16:40:02-07:00",
+      "folder_id": 8123655,
       "id": 34124,
       "instance_id": 125360948,
       "rating": 0
@@ -13064,6 +13349,7 @@
         "year": 2003
       },
       "date_added": "2026-10-19T08:58:20-07:00",
+      "folder_id": 1,
       "id": 401112,
       "instance_id": 2195823317,
       "rating": 0
@@ -13120,6 +13406,7 @@
         "year": 1995
       },
       "date_added": "2026-09-05T10:26:36-07:00",
+      "folder_id": 1,
       "id": 196667,
       "instance_id": 2181223106,
       "rating": 0
@@ -13173,8 +13460,15 @@
         "year": 1998
       },
       "date_added": "2014-07-21T08:37:32-07:00",
+      "folder_id": 8123655,
       "id": 2144951,
       "instance_id": 107677490,
+      "notes": [
+        {
+          "field_id": 1,
+          "value": "Very Good (VG)"
+        }
+      ],
       "rating": 0
     },
     {
@@ -13230,6 +13524,7 @@
         "year": 2016
       },
       "date_added": "2016-11-18T09:48:34-08:00",
+      "folder_id": 8123655,
       "id": 8327308,
       "instance_id": 198132467,
       "rating": 0
@@ -13288,6 +13583,7 @@
         "year": 2026
       },
       "date_added": "2026-09-14T00:14:01-07:00",
+      "folder_id": 1,
       "id": 38011596,
       "instance_id": 2184181621,
       "rating": 0
@@ -13353,6 +13649,7 @@
         "year": 2020
       },
       "date_added": "2026-07-06T13:27:19-07:00",
+      "folder_id": 1,
       "id": 15663513,
       "instance_id": 2161659297,
       "rating": 0
@@ -13406,6 +13703,7 @@
         "year": 2013
       },
       "date_added": "2014-06-10T10:32:50-07:00",
+      "folder_id": 8123655,
       "id": 4370933,
       "instance_id": 107677500,
       "rating": 0
@@ -13481,8 +13779,19 @@
         "year": 2015
       },
       "date_added": "2016-11-13T11:31:35-08:00",
+      "folder_id": 8123655,
       "id": 7509259,
       "instance_id": 197382176,
+      "notes": [
+        {
+          "field_id": 1,
+          "value": "Mint (M)"
+        },
+        {
+          "field_id": 2,
+          "value": "Mint (M)"
+        }
+      ],
       "rating": 0
     },
     {
@@ -13534,6 +13843,7 @@
         "year": 2014
       },
       "date_added": "2015-04-24T17:04:36-07:00",
+      "folder_id": 8123655,
       "id": 5899265,
       "instance_id": 127745879,
       "rating": 0
@@ -13589,6 +13899,7 @@
         "year": 2014
       },
       "date_added": "2014-08-07T19:10:12-07:00",
+      "folder_id": 8123655,
       "id": 5533740,
       "instance_id": 107677515,
       "rating": 0
@@ -13644,6 +13955,7 @@
         "year": 2014
       },
       "date_added": "2026-10-17T12:14:51-07:00",
+      "folder_id": 1,
       "id": 5949336,
       "instance_id": 2195161144,
       "rating": 0
@@ -13699,6 +14011,7 @@
         "year": 2025
       },
       "date_added": "2026-10-07T07:39:33-07:00",
+      "folder_id": 1,
       "id": 35854657,
       "instance_id": 2191732708,
       "rating": 0
@@ -13754,6 +14067,7 @@
         "year": 0
       },
       "date_added": "2026-08-07T10:16:51-07:00",
+      "folder_id": 1,
       "id": 31729361,
       "instance_id": 2171474572,
       "rating": 0
@@ -13810,6 +14124,7 @@
         "year": 2012
       },
       "date_added": "2024-12-21T07:01:44-08:00",
+      "folder_id": 8123655,
       "id": 4064530,
       "instance_id": 1870451925,
       "rating": 0
@@ -13867,6 +14182,7 @@
         "year": 2023
       },
       "date_added": "2024-12-21T07:04:16-08:00",
+      "folder_id": 8123655,
       "id": 27991500,
       "instance_id": 1870454442,
       "rating": 0
@@ -13923,6 +14239,7 @@
         "year": 2013
       },
       "date_added": "2024-12-23T01:17:13-08:00",
+      "folder_id": 8123655,
       "id": 5009923,
       "instance_id": 1872253539,
       "rating": 0
@@ -13979,6 +14296,7 @@
         "year": 2011
       },
       "date_added": "2015-04-14T09:22:07-07:00",
+      "folder_id": 8123655,
       "id": 2832463,
       "instance_id": 126742121,
       "rating": 0
@@ -14043,6 +14361,7 @@
         "year": 2014
       },
       "date_added": "2015-06-08T20:19:10-07:00",
+      "folder_id": 8123655,
       "id": 5361534,
       "instance_id": 131956932,
       "rating": 0
@@ -14096,6 +14415,7 @@
         "year": 2005
       },
       "date_added": "2017-07-28T19:45:34-07:00",
+      "folder_id": 8123655,
       "id": 430244,
       "instance_id": 242045530,
       "rating": 0
@@ -14151,6 +14471,7 @@
         "year": 1998
       },
       "date_added": "2026-09-17T12:48:50-07:00",
+      "folder_id": 1,
       "id": 100785,
       "instance_id": 2185250507,
       "rating": 0
@@ -14206,6 +14527,7 @@
         "year": 2007
       },
       "date_added": "2026-10-14T10:16:03-07:00",
+      "folder_id": 1,
       "id": 1174842,
       "instance_id": 2194149339,
       "rating": 0
@@ -14262,6 +14584,7 @@
         "year": 2014
       },
       "date_added": "2015-02-10T11:48:32-08:00",
+      "folder_id": 8123655,
       "id": 5750416,
       "instance_id": 120683619,
       "rating": 0
@@ -14316,6 +14639,7 @@
         "year": 2014
       },
       "date_added": "2015-02-10T11:48:20-08:00",
+      "folder_id": 8123655,
       "id": 6274342,
       "instance_id": 120683602,
       "rating": 0
@@ -14383,6 +14707,7 @@
         "year": 2026
       },
       "date_added": "2026-10-06T23:40:43-07:00",
+      "folder_id": 1,
       "id": 36817114,
       "instance_id": 2191644211,
       "rating": 0
@@ -14438,6 +14763,7 @@
         "year": 2020
       },
       "date_added": "2024-12-21T07:06:50-08:00",
+      "folder_id": 8123655,
       "id": 14876436,
       "instance_id": 1870457118,
       "rating": 0
@@ -14491,6 +14817,7 @@
         "year": 0
       },
       "date_added": "2026-10-19T08:58:14-07:00",
+      "folder_id": 1,
       "id": 1629953,
       "instance_id": 2195823286,
       "rating": 0
@@ -14546,6 +14873,7 @@
         "year": 2014
       },
       "date_added": "2014-08-03T11:39:14-07:00",
+      "folder_id": 8123655,
       "id": 5866943,
       "instance_id": 107677521,
       "rating": 0
@@ -14602,6 +14930,7 @@
         "year": 2017
       },
       "date_added": "2025-01-06T09:54:40-08:00",
+      "folder_id": 1,
       "id": 10751749,
       "instance_id": 1889631075,
       "rating": 0
@@ -14655,6 +14984,7 @@
         "year": 2014
       },
       "date_added": "2014-08-27T20:19:17-07:00",
+      "folder_id": 8123655,
       "id": 5467895,
       "instance_id": 107677514,
       "rating": 0
@@ -14709,6 +15039,7 @@
         "year": 2026
       },
       "date_added": "2026-06-17T22:44:03-07:00",
+      "folder_id": 1,
       "id": 36405814,
       "instance_id": 2156157529,
       "rating": 0
@@ -14763,6 +15094,7 @@
         "year": 2006
       },
       "date_added": "2026-10-19T08:58:17-07:00",
+      "folder_id": 1,
       "id": 738692,
       "instance_id": 2195823304,
       "rating": 0
@@ -14818,6 +15150,7 @@
         "year": 2015
       },
       "date_added": "2015-07-04T18:35:23-07:00",
+      "folder_id": 8123655,
       "id": 6915868,
       "instance_id": 134196186,
       "rating": 0
@@ -14873,6 +15206,7 @@
         "year": 2023
       },
       "date_added": "2026-11-05T22:42:59-08:00",
+      "folder_id": 1,
       "id": 28649794,
       "instance_id": 2201598782,
       "rating": 0
@@ -14935,6 +15269,7 @@
         "year": 2017
       },
       "date_added": "2026-11-05T22:43:12-08:00",
+      "folder_id": 1,
       "id": 9751772,
       "instance_id": 2201598803,
       "rating": 0
@@ -14989,6 +15324,7 @@
         "year": 2019
       },
       "date_added": "2024-12-21T07:22:51-08:00",
+      "folder_id": 8123655,
       "id": 14086435,
       "instance_id": 1870474362,
       "rating": 0
