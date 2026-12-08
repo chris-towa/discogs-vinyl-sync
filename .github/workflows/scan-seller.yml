@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: seller-inventory-scan
+  group: discogs-data-writes
   cancel-in-progress: false
 
 jobs:
@@ -19,6 +19,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
+          fetch-depth: 0
           persist-credentials: true
       - uses: actions/setup-python@v5
         with:
@@ -38,6 +40,7 @@ jobs:
           git add data/sellers/wgwstore/ || true
           if ! git diff --cached --quiet; then
             git commit -m "Checkpoint wgwstore inventory scan"
+            git pull --rebase origin main
             git push
           else
             echo "No new progress"
