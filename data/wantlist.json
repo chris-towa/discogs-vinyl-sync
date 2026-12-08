@@ -16842,6 +16842,68 @@
       "basic_information": {
         "artists": [
           {
+            "anv": "DJ Elin",
+            "id": 10802,
+            "join": "",
+            "name": "Elin",
+            "resource_url": "https://api.discogs.com/artists/10802",
+            "role": "",
+            "tracks": ""
+          }
+        ],
+        "cover_image": "https://i.discogs.com/9eV6fXSc-9r_lu9aHliR-P28BWpdVGVoyU3JIYWveCA/rs:fit/g:sm/q:90/h:600/w:595/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMDQw/NS0xNDQ1Njk5Nzg4/LTQ0MjguanBlZw.jpeg",
+        "formats": [
+          {
+            "descriptions": [
+              "12\""
+            ],
+            "name": "Vinyl",
+            "qty": "1"
+          }
+        ],
+        "genres": [
+          "Electronic"
+        ],
+        "id": 330405,
+        "labels": [
+          {
+            "catno": "B031923-01",
+            "entity_type": "1",
+            "entity_type_name": "Label",
+            "id": 8938,
+            "name": "Frauenfunk Schallplatten",
+            "resource_url": "https://api.discogs.com/labels/8938"
+          },
+          {
+            "catno": "0108340A45",
+            "entity_type": "1",
+            "entity_type_name": "Label",
+            "id": 6484,
+            "name": "A45 Music",
+            "resource_url": "https://api.discogs.com/labels/6484"
+          }
+        ],
+        "master_id": 133468,
+        "master_url": "https://api.discogs.com/masters/133468",
+        "resource_url": "https://api.discogs.com/releases/330405",
+        "styles": [
+          "Minimal",
+          "Tech House"
+        ],
+        "thumb": "https://i.discogs.com/MuJ1ZyyTktVA9d9Qe1yErGuhBX_epHxpDsGEjiTPPHE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzMDQw/NS0xNDQ1Njk5Nzg4/LTQ0MjguanBlZw.jpeg",
+        "title": "Geile Tiere",
+        "year": 2000
+      },
+      "date_added": "2026-12-08T07:20:36-08:00",
+      "id": 330405,
+      "notes": "",
+      "rating": 0,
+      "resource_url": "https://api.discogs.com/users/chris-towa/wants/330405"
+    },
+    {
+      "basic_information": {
+        "artists": [
+          {
             "anv": "",
             "id": 64111,
             "join": "",

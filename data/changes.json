@@ -1,67 +1,18 @@
 {
   "collection_added": [],
   "collection_removed": [],
-  "generated_at": "2026-12-08T14:33:42.068144+00:00",
+  "generated_at": "2026-12-08T16:48:29.423952+00:00",
   "initial_sync": false,
   "username": "chris-towa",
   "wantlist_added": [
     {
-      "added": "2026-12-02T09:26:05-08:00",
-      "artist": "Krome & Time",
-      "label": "Suburban Base Records",
-      "release_id": 10136344,
-      "title": "This Sound Is For The Underground",
-      "year": 2017
-    },
-    {
-      "added": "2026-12-03T06:50:37-08:00",
-      "artist": "Corrie",
-      "label": "Wiggle",
-      "release_id": 203992,
-      "title": "Groove Me Last / Vegas",
-      "year": 2003
-    },
-    {
-      "added": "2026-12-03T06:51:13-08:00",
-      "artist": "Modeler",
-      "label": "Dubsided",
-      "release_id": 212554,
-      "title": "Island Life",
-      "year": 2003
-    },
-    {
-      "added": "2026-12-03T06:53:43-08:00",
-      "artist": "Various",
-      "label": "Dias De Campo Records",
-      "release_id": 34429624,
-      "title": "Amigos 002",
-      "year": 2025
-    },
-    {
-      "added": "2026-12-07T07:58:53-08:00",
-      "artist": "Awesome 3",
-      "label": "XL Recordings",
-      "release_id": 353706,
-      "title": "Don't Go",
-      "year": 2004
-    },
-    {
-      "added": "2026-12-03T06:51:27-08:00",
-      "artist": "Modeler",
-      "label": "Dubsided",
-      "release_id": 5171092,
-      "title": "Island Life",
-      "year": 2006
+      "added": "2026-12-08T07:20:36-08:00",
+      "artist": "Elin",
+      "label": "Frauenfunk Schallplatten, A45 Music",
+      "release_id": 330405,
+      "title": "Geile Tiere",
+      "year": 2000
     }
   ],
-  "wantlist_removed": [
-    {
-      "added": "2026-09-18T12:57:25-07:00",
-      "artist": "The Julia Set",
-      "label": "Vertigo (2), Vertigo (2)",
-      "release_id": 132311,
-      "title": "Catch Your Pain EP",
-      "year": 1999
-    }
-  ]
+  "wantlist_removed": []
 }
