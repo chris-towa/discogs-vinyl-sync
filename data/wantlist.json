@@ -13337,6 +13337,63 @@
         "artists": [
           {
             "anv": "",
+            "id": 16022,
+            "join": "",
+            "name": "Jesse Rose",
+            "resource_url": "https://api.discogs.com/artists/16022",
+            "role": "",
+            "tracks": ""
+          }
+        ],
+        "cover_image": "https://i.discogs.com/qYFQmciibL1bEZ1ndz2koanYlouL-Xrock7-19q21O8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTk0/MC0xNjc2MDE0NTg5/LTU2MjkuanBlZw.jpeg",
+        "formats": [
+          {
+            "descriptions": [
+              "12\"",
+              "33 ⅓ RPM",
+              "EP"
+            ],
+            "name": "Vinyl",
+            "qty": "1",
+            "text": "180 gram"
+          }
+        ],
+        "genres": [
+          "Electronic"
+        ],
+        "id": 395940,
+        "labels": [
+          {
+            "catno": "DSD004",
+            "entity_type": "1",
+            "entity_type_name": "Label",
+            "id": 17055,
+            "name": "Dubsided",
+            "resource_url": "https://api.discogs.com/labels/17055"
+          }
+        ],
+        "master_id": 0,
+        "master_url": null,
+        "resource_url": "https://api.discogs.com/releases/395940",
+        "styles": [
+          "Tech House",
+          "House"
+        ],
+        "thumb": "https://i.discogs.com/H_vreLwVz7HLYqvIwmv1-ECbAV7hIr0PQ2sKI-t2Uks/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5NTk0/MC0xNjc2MDE0NTg5/LTU2MjkuanBlZw.jpeg",
+        "title": "Let's Start Again EP",
+        "year": 2005
+      },
+      "date_added": "2026-12-10T12:49:10-08:00",
+      "id": 395940,
+      "notes": "",
+      "rating": 0,
+      "resource_url": "https://api.discogs.com/users/chris-towa/wants/395940"
+    },
+    {
+      "basic_information": {
+        "artists": [
+          {
+            "anv": "",
             "id": 194,
             "join": "",
             "name": "Various",
@@ -17673,6 +17730,60 @@
       "notes": "",
       "rating": 0,
       "resource_url": "https://api.discogs.com/users/chris-towa/wants/27749"
+    },
+    {
+      "basic_information": {
+        "artists": [
+          {
+            "anv": "",
+            "id": 69654,
+            "join": "",
+            "name": "Modeler",
+            "resource_url": "https://api.discogs.com/artists/69654",
+            "role": "",
+            "tracks": ""
+          }
+        ],
+        "cover_image": "https://i.discogs.com/QIayUlJKD65xgS-6FLqbmo9Va9vKW-NBvXt4Oa-HvuU/rs:fit/g:sm/q:90/h:310/w:310/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMTc2/LTExMTIwMjM3NDgu/Z2lm.jpeg",
+        "formats": [
+          {
+            "descriptions": [
+              "12\"",
+              "EP"
+            ],
+            "name": "Vinyl",
+            "qty": "1"
+          }
+        ],
+        "genres": [
+          "Electronic"
+        ],
+        "id": 91176,
+        "labels": [
+          {
+            "catno": "FRM:002",
+            "entity_type": "1",
+            "entity_type_name": "Label",
+            "id": 3827,
+            "name": "Front Room Recordings",
+            "resource_url": "https://api.discogs.com/labels/3827"
+          }
+        ],
+        "master_id": 6080,
+        "master_url": "https://api.discogs.com/masters/6080",
+        "resource_url": "https://api.discogs.com/releases/91176",
+        "styles": [
+          "Tech House"
+        ],
+        "thumb": "https://i.discogs.com/CSX5hVYJzMgJ8m3yksHCpfipLkRN-GqyXKYXnHI-PAs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMTc2/LTExMTIwMjM3NDgu/Z2lm.jpeg",
+        "title": "Crisp Still EP",
+        "year": 2001
+      },
+      "date_added": "2026-12-10T12:46:57-08:00",
+      "id": 91176,
+      "notes": "",
+      "rating": 0,
+      "resource_url": "https://api.discogs.com/users/chris-towa/wants/91176"
     },
     {
       "basic_information": {
@@ -29878,6 +29989,70 @@
       "notes": "",
       "rating": 0,
       "resource_url": "https://api.discogs.com/users/chris-towa/wants/3293600"
+    },
+    {
+      "basic_information": {
+        "artists": [
+          {
+            "anv": "Jesse",
+            "id": 16022,
+            "join": "vs",
+            "name": "Jesse Rose",
+            "resource_url": "https://api.discogs.com/artists/16022",
+            "role": "",
+            "tracks": ""
+          },
+          {
+            "anv": "Pharrell",
+            "id": 90037,
+            "join": "",
+            "name": "Pharrell Williams",
+            "resource_url": "https://api.discogs.com/artists/90037",
+            "role": "",
+            "tracks": ""
+          }
+        ],
+        "cover_image": "https://i.discogs.com/XoCk7adH3pg4SR82bp2SUVxN3Mi_k4IUBV7HGeHgiJ4/rs:fit/g:sm/q:90/h:428/w:428/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTM1/NjAtMTI5NzcwNTE2/Ni5qcGVn.jpeg",
+        "formats": [
+          {
+            "descriptions": [
+              "12\"",
+              "Limited Edition",
+              "Single Sided"
+            ],
+            "name": "Vinyl",
+            "qty": "1"
+          }
+        ],
+        "genres": [
+          "Electronic"
+        ],
+        "id": 2713560,
+        "labels": [
+          {
+            "catno": "none",
+            "entity_type": "1",
+            "entity_type_name": "Label",
+            "id": 1818,
+            "name": "Not On Label",
+            "resource_url": "https://api.discogs.com/labels/1818"
+          }
+        ],
+        "master_id": 165854,
+        "master_url": "https://api.discogs.com/masters/165854",
+        "resource_url": "https://api.discogs.com/releases/2713560",
+        "styles": [
+          "House"
+        ],
+        "thumb": "https://i.discogs.com/NR5I72VhIBwH73AYjKkVpB5jtPOmbDLWxosVAN81wpk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTM1/NjAtMTI5NzcwNTE2/Ni5qcGVn.jpeg",
+        "title": "Can I Have It Like Phat?",
+        "year": 2005
+      },
+      "date_added": "2026-12-10T12:54:11-08:00",
+      "id": 2713560,
+      "notes": "",
+      "rating": 0,
+      "resource_url": "https://api.discogs.com/users/chris-towa/wants/2713560"
     },
     {
       "basic_information": {

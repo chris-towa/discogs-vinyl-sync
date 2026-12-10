@@ -1,9 +1,34 @@
 {
   "collection_added": [],
   "collection_removed": [],
-  "generated_at": "2026-12-09T19:01:43.865663+00:00",
+  "generated_at": "2026-12-10T20:57:06.168004+00:00",
   "initial_sync": false,
   "username": "chris-towa",
-  "wantlist_added": [],
+  "wantlist_added": [
+    {
+      "added": "2026-12-10T12:54:11-08:00",
+      "artist": "Jesse Rose, Pharrell Williams",
+      "label": "Not On Label",
+      "release_id": 2713560,
+      "title": "Can I Have It Like Phat?",
+      "year": 2005
+    },
+    {
+      "added": "2026-12-10T12:49:10-08:00",
+      "artist": "Jesse Rose",
+      "label": "Dubsided",
+      "release_id": 395940,
+      "title": "Let's Start Again EP",
+      "year": 2005
+    },
+    {
+      "added": "2026-12-10T12:46:57-08:00",
+      "artist": "Modeler",
+      "label": "Front Room Recordings",
+      "release_id": 91176,
+      "title": "Crisp Still EP",
+      "year": 2001
+    }
+  ],
   "wantlist_removed": []
 }
