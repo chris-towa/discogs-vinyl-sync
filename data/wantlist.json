@@ -13282,61 +13282,6 @@
         "artists": [
           {
             "anv": "",
-            "id": 69654,
-            "join": "",
-            "name": "Modeler",
-            "resource_url": "https://api.discogs.com/artists/69654",
-            "role": "",
-            "tracks": ""
-          }
-        ],
-        "cover_image": "https://i.discogs.com/a-grL1ontqrBcnY-SmVruHxdF_rWndUh0lN2z5foos4/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNzEw/OTItMTM4NjQzOTU3/NC0zNDI1LmpwZWc.jpeg",
-        "formats": [
-          {
-            "descriptions": [
-              "12\"",
-              "33 ⅓ RPM",
-              "Repress"
-            ],
-            "name": "Vinyl",
-            "qty": "1"
-          }
-        ],
-        "genres": [
-          "Electronic"
-        ],
-        "id": 5171092,
-        "labels": [
-          {
-            "catno": "DSD002",
-            "entity_type": "1",
-            "entity_type_name": "Label",
-            "id": 17055,
-            "name": "Dubsided",
-            "resource_url": "https://api.discogs.com/labels/17055"
-          }
-        ],
-        "master_id": 627063,
-        "master_url": "https://api.discogs.com/masters/627063",
-        "resource_url": "https://api.discogs.com/releases/5171092",
-        "styles": [
-          "House"
-        ],
-        "thumb": "https://i.discogs.com/0hrB5m9b4QU5YlrATCWeGv6D5Ek2wkKVEcJQbqMmcsM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTUxNzEw/OTItMTM4NjQzOTU3/NC0zNDI1LmpwZWc.jpeg",
-        "title": "Island Life",
-        "year": 2006
-      },
-      "date_added": "2026-12-03T06:51:27-08:00",
-      "id": 5171092,
-      "notes": "",
-      "rating": 0,
-      "resource_url": "https://api.discogs.com/users/chris-towa/wants/5171092"
-    },
-    {
-      "basic_information": {
-        "artists": [
-          {
-            "anv": "",
             "id": 16022,
             "join": "",
             "name": "Jesse Rose",
