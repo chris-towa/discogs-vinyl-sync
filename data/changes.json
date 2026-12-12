@@ -1,18 +1,9 @@
 {
   "collection_added": [],
   "collection_removed": [],
-  "generated_at": "2026-12-11T22:01:52.221310+00:00",
+  "generated_at": "2026-12-12T20:48:40.187725+00:00",
   "initial_sync": false,
   "username": "chris-towa",
   "wantlist_added": [],
-  "wantlist_removed": [
-    {
-      "added": "2026-12-03T06:51:27-08:00",
-      "artist": "Modeler",
-      "label": "Dubsided",
-      "release_id": 5171092,
-      "title": "Island Life",
-      "year": 2006
-    }
-  ]
+  "wantlist_removed": []
 }
