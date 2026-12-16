@@ -22898,7 +22898,7 @@
         "master_url": "https://api.discogs.com/masters/131639",
         "resource_url": "https://api.discogs.com/releases/450473",
         "styles": [
-          "House",
+          "UK Garage",
           "Speed Garage"
         ],
         "thumb": "https://i.discogs.com/JxZd_RL_1KLK5H-95AYAz09fW6YkYyT3mXgHj3tRAO8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ1MDQ3/My0xNDM0NTQ3NjAw/LTExODAuanBlZw.jpeg",
@@ -43662,6 +43662,69 @@
       "notes": "",
       "rating": 0,
       "resource_url": "https://api.discogs.com/users/chris-towa/wants/309255"
+    },
+    {
+      "basic_information": {
+        "artists": [
+          {
+            "anv": "Bluegoose",
+            "id": 97190,
+            "join": "vs",
+            "name": "Blue Goose",
+            "resource_url": "https://api.discogs.com/artists/97190",
+            "role": "",
+            "tracks": ""
+          },
+          {
+            "anv": "",
+            "id": 724,
+            "join": "",
+            "name": "Silverlining",
+            "resource_url": "https://api.discogs.com/artists/724",
+            "role": "",
+            "tracks": ""
+          }
+        ],
+        "cover_image": "https://i.discogs.com/GD6faftw5u1tr-2GwNK14NeeUTLhcS_PEIVZklWp7c8/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDA5/My0xNDQzMDA0NzIz/LTY3MzguanBlZw.jpeg",
+        "formats": [
+          {
+            "descriptions": [
+              "12\""
+            ],
+            "name": "Vinyl",
+            "qty": "1"
+          }
+        ],
+        "genres": [
+          "Electronic"
+        ],
+        "id": 154093,
+        "labels": [
+          {
+            "catno": "SUR011",
+            "entity_type": "1",
+            "entity_type_name": "Label",
+            "id": 4296,
+            "name": "Surreal",
+            "resource_url": "https://api.discogs.com/labels/4296"
+          }
+        ],
+        "master_id": 251600,
+        "master_url": "https://api.discogs.com/masters/251600",
+        "resource_url": "https://api.discogs.com/releases/154093",
+        "styles": [
+          "Breaks",
+          "Tech House"
+        ],
+        "thumb": "https://i.discogs.com/X7d67JxtdyqSKgJQCQDXvKxtoc9HctDu3vI-Bd3SNL0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1NDA5/My0xNDQzMDA0NzIz/LTY3MzguanBlZw.jpeg",
+        "title": "Taken Over",
+        "year": 1999
+      },
+      "date_added": "2026-12-15T07:34:24-08:00",
+      "id": 154093,
+      "notes": "",
+      "rating": 0,
+      "resource_url": "https://api.discogs.com/users/chris-towa/wants/154093"
     },
     {
       "basic_information": {
