@@ -1,9 +1,18 @@
 {
   "collection_added": [],
   "collection_removed": [],
-  "generated_at": "2026-12-16T16:01:39.122313+00:00",
+  "generated_at": "2026-12-17T11:44:07.026830+00:00",
   "initial_sync": false,
   "username": "chris-towa",
-  "wantlist_added": [],
+  "wantlist_added": [
+    {
+      "added": "2026-12-16T21:56:31-08:00",
+      "artist": "Puff Daddy & The Family",
+      "label": "Bad Boy Entertainment",
+      "release_id": 363781,
+      "title": "Been Around The World (Armand Mixes)",
+      "year": 1997
+    }
+  ],
   "wantlist_removed": []
 }

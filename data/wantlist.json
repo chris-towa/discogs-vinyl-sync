@@ -4190,6 +4190,64 @@
         "artists": [
           {
             "anv": "",
+            "id": 21001,
+            "join": "",
+            "name": "Puff Daddy & The Family",
+            "resource_url": "https://api.discogs.com/artists/21001",
+            "role": "",
+            "tracks": ""
+          }
+        ],
+        "cover_image": "https://i.discogs.com/Skubmwn30ZUeI_lUqjuuajiWIx7oJo6dB0K7Gxnu8ds/rs:fit/g:sm/q:90/h:577/w:575/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Mzc4/MS0xMTgwOTA5NjM1/LmpwZWc.jpeg",
+        "formats": [
+          {
+            "descriptions": [
+              "12\"",
+              "33 ⅓ RPM",
+              "Promo"
+            ],
+            "name": "Vinyl",
+            "qty": "1"
+          }
+        ],
+        "genres": [
+          "Electronic",
+          "Hip Hop"
+        ],
+        "id": 363781,
+        "labels": [
+          {
+            "catno": "BBDP-9135",
+            "entity_type": "1",
+            "entity_type_name": "Label",
+            "id": 13090,
+            "name": "Bad Boy Entertainment",
+            "resource_url": "https://api.discogs.com/labels/13090"
+          }
+        ],
+        "master_id": 57935,
+        "master_url": "https://api.discogs.com/masters/57935",
+        "resource_url": "https://api.discogs.com/releases/363781",
+        "styles": [
+          "House",
+          "Speed Garage",
+          "Drum n Bass"
+        ],
+        "thumb": "https://i.discogs.com/1ZKLKBGa05aFgTkokEHV4tx2lPq69MFgCcTy-RwGbCI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM2Mzc4/MS0xMTgwOTA5NjM1/LmpwZWc.jpeg",
+        "title": "Been Around The World (Armand Mixes)",
+        "year": 1997
+      },
+      "date_added": "2026-12-16T21:56:31-08:00",
+      "id": 363781,
+      "notes": "",
+      "rating": 0,
+      "resource_url": "https://api.discogs.com/users/chris-towa/wants/363781"
+    },
+    {
+      "basic_information": {
+        "artists": [
+          {
+            "anv": "",
             "id": 1455442,
             "join": "",
             "name": "Brawther",
