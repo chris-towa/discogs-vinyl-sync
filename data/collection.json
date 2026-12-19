@@ -3188,6 +3188,60 @@
         "artists": [
           {
             "anv": "",
+            "id": 69654,
+            "join": "",
+            "name": "Modeler",
+            "resource_url": "https://api.discogs.com/artists/69654",
+            "role": "",
+            "tracks": ""
+          }
+        ],
+        "cover_image": "https://i.discogs.com/TDI3ICHttg85Kji7grdFmYPE5kx0w9R6rTeZq32AHP0/rs:fit/g:sm/q:90/h:600/w:588/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjU1/NC0xMzg2NDQyMjYy/LTU1NTIuanBlZw.jpeg",
+        "formats": [
+          {
+            "descriptions": [
+              "12\"",
+              "33 ⅓ RPM"
+            ],
+            "name": "Vinyl",
+            "qty": "1"
+          }
+        ],
+        "genres": [
+          "Electronic"
+        ],
+        "id": 212554,
+        "labels": [
+          {
+            "catno": "DSD002",
+            "entity_type": "1",
+            "entity_type_name": "Label",
+            "id": 17055,
+            "name": "Dubsided",
+            "resource_url": "https://api.discogs.com/labels/17055"
+          }
+        ],
+        "master_id": 627063,
+        "master_url": "https://api.discogs.com/masters/627063",
+        "resource_url": "https://api.discogs.com/releases/212554",
+        "styles": [
+          "House"
+        ],
+        "thumb": "https://i.discogs.com/CLEFTYUKK1asLyL8WxaN2KGeeQjZ5OG8b0ydAx307io/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxMjU1/NC0xMzg2NDQyMjYy/LTU1NTIuanBlZw.jpeg",
+        "title": "Island Life",
+        "year": 2003
+      },
+      "date_added": "2026-12-18T06:18:08-08:00",
+      "folder_id": 1,
+      "id": 212554,
+      "instance_id": 2216350457,
+      "rating": 0
+    },
+    {
+      "basic_information": {
+        "artists": [
+          {
+            "anv": "",
             "id": 52758,
             "join": "",
             "name": "Justice (3)",
