@@ -1,27 +1,9 @@
 {
-  "collection_added": [
-    {
-      "added": "2026-12-18T06:18:08-08:00",
-      "artist": "Modeler",
-      "label": "Dubsided",
-      "release_id": 212554,
-      "title": "Island Life",
-      "year": 2003
-    }
-  ],
+  "collection_added": [],
   "collection_removed": [],
-  "generated_at": "2026-12-19T10:49:52.851213+00:00",
+  "generated_at": "2026-12-20T10:53:33.666449+00:00",
   "initial_sync": false,
   "username": "chris-towa",
   "wantlist_added": [],
-  "wantlist_removed": [
-    {
-      "added": "2026-12-03T06:51:13-08:00",
-      "artist": "Modeler",
-      "label": "Dubsided",
-      "release_id": 212554,
-      "title": "Island Life",
-      "year": 2003
-    }
-  ]
+  "wantlist_removed": []
 }
