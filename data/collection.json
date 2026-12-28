@@ -9809,9 +9809,9 @@
         "master_url": null,
         "resource_url": "https://api.discogs.com/releases/32419395",
         "styles": [
-          "House",
           "UK Garage",
-          "Breaks"
+          "Speed Garage",
+          "Breakbeat"
         ],
         "thumb": "https://i.discogs.com/b9pQksLvdCok31poYXCg7Sx4pdRwflmAmjo_4YIzwlA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDE5/Mzk1LTE3MzI5MTQw/NTUtMjk4OC5qcGVn.jpeg",
         "title": "Volume 6",
