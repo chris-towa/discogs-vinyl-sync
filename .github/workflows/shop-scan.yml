@@ -1,0 +1,81 @@
+name: Vinyl shop reference scan
+on:
+  pull_request:
+    paths:
+      - 'shop_scanner/**'
+      - 'tests/test_shop_scanner.py'
+      - '.github/workflows/shop-scan.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '37 6 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: vinyl-shop-scan-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s tests -p test_shop_scanner.py -v
+  scan:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: tests
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Load prior scanner state without touching main
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p shop-data
+          code=0
+          git ls-remote --exit-code origin refs/heads/shop-index >/dev/null || code=$?
+          if [ "$code" = 0 ]; then
+            git fetch --depth=1 origin refs/heads/shop-index:refs/remotes/origin/shop-index
+            git show origin/shop-index:shop-data/history.json > shop-data/history.json
+          elif [ "$code" != 2 ]; then
+            exit "$code"
+          fi
+      - name: Scan approved shops
+        id: scan
+        shell: bash
+        run: |
+          set +e
+          python3 shop_scanner/scan.py --data data --out shop-data
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          test -s shop-data/status.json && test -s shop-data/inventory.json && test -s shop-data/changes.json
+      - name: Publish only scanner output to separate branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest="$(mktemp -d)"
+          if git show-ref --verify --quiet refs/remotes/origin/shop-index; then
+            git worktree add --detach "$dest" refs/remotes/origin/shop-index
+          else
+            git worktree add --detach "$dest" HEAD
+          fi
+          mkdir -p "$dest/shop-data"
+          cp shop-data/{status,inventory,changes}.json "$dest/shop-data/"
+          if [ -f shop-data/history.json ]; then
+            cp shop-data/history.json "$dest/shop-data/"
+          else
+            printf '%s\n' '{"items":[]}' > "$dest/shop-data/history.json"
+          fi
+          git -C "$dest" config user.name "github-actions[bot]"
+          git -C "$dest" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$dest" add shop-data
+          if ! git -C "$dest" diff --cached --quiet; then
+            git -C "$dest" commit -m "Update vinyl shop reference index"
+          fi
+          git -C "$dest" push origin HEAD:refs/heads/shop-index
+      - name: Fail visibly on unverified data
+        run: test "${{ steps.scan.outputs.code }}" = 0
