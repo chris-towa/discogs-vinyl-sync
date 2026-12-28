@@ -19,6 +19,25 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m unittest discover -s tests -p test_shop_scanner.py -v
+  smoke:
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'feature/shop-scanner'
+    needs: tests
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Live read-only smoke test (one detail per enabled merchant)
+        shell: bash
+        run: |
+          set +e
+          python3 shop_scanner/scan.py --data data --out smoke-output --limit 1
+          code=$?
+          if [ -f smoke-output/status.json ]; then
+            cat smoke-output/status.json
+          fi
+          exit "$code"
   scan:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: tests
