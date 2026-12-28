@@ -44,3 +44,16 @@ Die AGB-Stichproben ergaben für die vier Pilotshops keine identifizierte ausdr�
    * https://raw.githubusercontent.com/chris-towa/discogs-vinyl-sync/shop-index/shop-data/inventory.json
    * https://raw.githubusercontent.com/chris-towa/discogs-vinyl-sync/shop-index/shop-data/changes.json
    Diese URLs existieren **erst nach dem ersten erfolgreich veröffentlichten Workflowlauf**. Scanner-Zeitstempel und pro-Shop-Status prüfen; keine veralteten Daten als aktuelle Empfehlungen ausgeben. Bei Teilausfall als solchen kennzeichnen. Keine unmittelbare Änderung der bestehenden ChatGPT-Automation in diesem PR.
+
+## Verifizierter GitHub-Runner-Smoke-Test
+
+Am 28.12.2026, 11:26–11:27 MEZ, wurde auf dem PR ein lesender Live-Test mit maximal einem Detail je Pilotshop ausgeführt. [GitHub Actions Run #2](https://github.com/chris-towa/discogs-vinyl-sync/actions/runs/52275520476). Die 18 Unit-/Mock-Integrationstests liefen ebenso erfolgreich auf GitHub.
+
+| Händler | Entdeckte Links | Details erfolgreich | Beobachtung |
+|---|---:|---:|---|
+| Hard Wax | 66 | 1 | ok |
+| OYE | 217 | 1 | ok |
+| HHV | 0 | 0 | Listen-HTTP-Antwort enthält keine passenden Produktlinks; Browserseite zeigt Produkte. Wahrscheinlich clientseitige Darstellung oder anders strukturierte HTTP-Antwort. |
+| Clone | nicht ermittelt | 0 | Stopp: Cache-Antwort älter als 1 Stunde. Kein erneuter Abruf/keine Umgehung. |
+
+Discogs-Sync vom 27.12.2026 11:51 UTC akzeptiert. Ein technisch qualifizierter Kandidat im Smoke-Test; keine Kaufempfehlung oder vollständige musikalische Prüfung. Die Gesamtzustandsanzeige "ok" bedeutet hier mindestens eine erfolgreiche Quelle; stets die einzelnen Shop-Status prüfen. Der Live-Smoke-Test verwendet keine Schreibrechte; es wurden keine Inventardateien in das Repository veröffentlicht. Der Produktionsworkflow ist noch nicht gemerged/aktiviert. Für HHV/Clone ist der Pilotparser vorhanden, aber automatisierte Live-Produktdetailprüfung nicht erfolgreich. Die Beschränkung auf vier Pilotshops und die Browser-/HTTP-Unterschiede bleiben bestehen.
