@@ -9233,6 +9233,62 @@
       "basic_information": {
         "artists": [
           {
+            "anv": "",
+            "id": 16837174,
+            "join": "",
+            "name": "Abajour",
+            "resource_url": "https://api.discogs.com/artists/16837174",
+            "role": "",
+            "tracks": ""
+          }
+        ],
+        "cover_image": "https://i.discogs.com/Mfiuse8dHPyiCtJJv61BIcONKxKy4QEwf0-8ijIWsME/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDkz/MTI0LTE3NjQzNDAz/NTktNDMyNS5qcGVn.jpeg",
+        "formats": [
+          {
+            "descriptions": [
+              "12\"",
+              "EP"
+            ],
+            "name": "Vinyl",
+            "qty": "1"
+          }
+        ],
+        "genres": [
+          "Electronic"
+        ],
+        "id": 35493124,
+        "labels": [
+          {
+            "catno": "CDAREC-001",
+            "entity_type": "1",
+            "entity_type_name": "Label",
+            "id": 4311604,
+            "name": "Chlamydia Dell’Arte",
+            "resource_url": "https://api.discogs.com/labels/4311604"
+          }
+        ],
+        "master_id": 0,
+        "master_url": null,
+        "resource_url": "https://api.discogs.com/releases/35493124",
+        "styles": [
+          "House",
+          "Breakbeat",
+          "Trance"
+        ],
+        "thumb": "https://i.discogs.com/ggLEsY8IcaytHFEIqpDGbTVR6WG9NsfEpEJcbrCqdrU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NDkz/MTI0LTE3NjQzNDAz/NTktNDMyNS5qcGVn.jpeg",
+        "title": "Abajour Draft",
+        "year": 2025
+      },
+      "date_added": "2026-12-28T10:55:35-08:00",
+      "id": 35493124,
+      "notes": "",
+      "rating": 0,
+      "resource_url": "https://api.discogs.com/users/chris-towa/wants/35493124"
+    },
+    {
+      "basic_information": {
+        "artists": [
+          {
             "anv": "Max",
             "id": 1482,
             "join": "",
@@ -24808,6 +24864,60 @@
       "notes": "",
       "rating": 0,
       "resource_url": "https://api.discogs.com/users/chris-towa/wants/147682"
+    },
+    {
+      "basic_information": {
+        "artists": [
+          {
+            "anv": "",
+            "id": 5821024,
+            "join": "",
+            "name": "Heimyl",
+            "resource_url": "https://api.discogs.com/artists/5821024",
+            "role": "",
+            "tracks": ""
+          }
+        ],
+        "cover_image": "https://i.discogs.com/5QqyGbawhpDIWiK9szditMS9ReNp8hA_bJycK7c0RYk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODI0/MTQxLTE3ODM0NjAw/MDItMTE3MC5qcGVn.jpeg",
+        "formats": [
+          {
+            "descriptions": [
+              "12\""
+            ],
+            "name": "Vinyl",
+            "qty": "1"
+          }
+        ],
+        "genres": [
+          "Electronic"
+        ],
+        "id": 37824141,
+        "labels": [
+          {
+            "catno": "LKDNV013",
+            "entity_type": "1",
+            "entity_type_name": "Label",
+            "id": 2601556,
+            "name": "Locked-In",
+            "resource_url": "https://api.discogs.com/labels/2601556"
+          }
+        ],
+        "master_id": 0,
+        "master_url": null,
+        "resource_url": "https://api.discogs.com/releases/37824141",
+        "styles": [
+          "Tech House",
+          "House"
+        ],
+        "thumb": "https://i.discogs.com/dQ1QW5tFwoIYEk1T95jMfFLPaIirtQzui7Ay2YrxpEo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3ODI0/MTQxLTE3ODM0NjAw/MDItMTE3MC5qcGVn.jpeg",
+        "title": "Basic Witchcraft",
+        "year": 2026
+      },
+      "date_added": "2026-12-28T21:50:09-08:00",
+      "id": 37824141,
+      "notes": "",
+      "rating": 0,
+      "resource_url": "https://api.discogs.com/users/chris-towa/wants/37824141"
     },
     {
       "basic_information": {
