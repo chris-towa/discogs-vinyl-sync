@@ -1,26 +1,9 @@
 {
   "collection_added": [],
   "collection_removed": [],
-  "generated_at": "2026-12-29T13:36:51.402654+00:00",
+  "generated_at": "2026-12-30T12:54:33.934170+00:00",
   "initial_sync": false,
   "username": "chris-towa",
-  "wantlist_added": [
-    {
-      "added": "2026-12-28T10:55:35-08:00",
-      "artist": "Abajour",
-      "label": "Chlamydia Dell’Arte",
-      "release_id": 35493124,
-      "title": "Abajour Draft",
-      "year": 2025
-    },
-    {
-      "added": "2026-12-28T21:50:09-08:00",
-      "artist": "Heimyl",
-      "label": "Locked-In",
-      "release_id": 37824141,
-      "title": "Basic Witchcraft",
-      "year": 2026
-    }
-  ],
+  "wantlist_added": [],
   "wantlist_removed": []
 }
