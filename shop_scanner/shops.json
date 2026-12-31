@@ -1,0 +1,142 @@
+[
+  {
+    "id": "hardwax",
+    "home": "https://hardwax.com",
+    "enabled": true,
+    "policy": "Public detail/index; robots excludes basket, audio and downloads. Limited factual reference index; review if rules change.",
+    "lists": [
+      "/this-week/",
+      "/back-in-stock/",
+      "/house/"
+    ],
+    "pattern": "^/\\d{4,}/[^/]+/[^/]+/$",
+    "parser": "hardwax"
+  },
+  {
+    "id": "hhv",
+    "home": "https://www.hhv.de",
+    "enabled": true,
+    "policy": "Public retail data and structured Product/MusicAlbum; robots checked per URL. Terms reviewed for retail; factual links only.",
+    "lists": [
+      "/records/katalog/house-deep-house-D2N100U9",
+      "/records/katalog/techno-minimal-tech-house-D2N96U9"
+    ],
+    "pattern": "^/records/artikel/[^/]+-\\d+$",
+    "parser": "schema"
+  },
+  {
+    "id": "oye",
+    "home": "https://oye-records.com",
+    "enabled": true,
+    "policy": "Public detail, new/used lists. Terms checked; no automation-specific prohibition found. Limited factual reference index.",
+    "lists": [
+      "/releases/new",
+      "/releases/used"
+    ],
+    "pattern": "^/releases/(?!new$|used$|upcoming$)[a-z0-9-]+$",
+    "parser": "oye"
+  },
+  {
+    "id": "clone",
+    "home": "https://clone.nl",
+    "enabled": true,
+    "policy": "Public individual detail with physical catalog number and explicit in/out of stock; robot rules exclude cart/reminder. Limited factual reference index; terms checked.",
+    "lists": [
+      "/all/new",
+      "/instock/back",
+      "/instock/genre/House"
+    ],
+    "pattern": "^/item\\d+\\.html$",
+    "parser": "clone"
+  },
+  {
+    "id": "deejay",
+    "home": "https://www.deejay.de",
+    "enabled": false,
+    "policy": "robots Content-Signal use=reference; search permitted but AI reuse unclear. Request permission for scheduled AI-report data feed.",
+    "lists": [
+      "/m_House/sm_News",
+      "/m_All/sm_BackInStock"
+    ],
+    "pattern": "^/[^/]+_Vinyl__\\d+$",
+    "parser": "schema"
+  },
+  {
+    "id": "decks",
+    "home": "https://www.decks.de",
+    "enabled": false,
+    "policy": "Content-Signal use=reference; dynamic shell without product content in test. Permission and supported interface required.",
+    "lists": [],
+    "pattern": "(?!)",
+    "parser": "unsupported"
+  },
+  {
+    "id": "elevate",
+    "home": "https://elevate.berlin",
+    "enabled": false,
+    "policy": "Shopify offers browser WebMCP/UCP storefront catalog. Agent requirements link blocked by client; use approved UCP integration only after review.",
+    "lists": [
+      "/collections/all-vinyl/House",
+      "/collections/all-vinyl/Back-in-stock"
+    ],
+    "pattern": "^/(?:collections/[^/]+/)?products/[^/]+$",
+    "parser": "unsupported"
+  },
+  {
+    "id": "wordandsound",
+    "home": "https://wordandsound.net",
+    "enabled": false,
+    "policy": "Distributor; end-user price hidden behind sign-in. Metadata only, no retail recommendations.",
+    "lists": [
+      "/new-arrivals"
+    ],
+    "pattern": "^/release/[^/]+$",
+    "parser": "unsupported"
+  },
+  {
+    "id": "yoyaku",
+    "home": "https://yoyaku.io",
+    "enabled": false,
+    "policy": "Personal extracts only; public repository republication needs written consent. Robots allows public pages but not transactional endpoints.",
+    "lists": [
+      "/releases/?arrived=7",
+      "/style/house/"
+    ],
+    "pattern": "^/release/[^/]+/$",
+    "parser": "unsupported"
+  },
+  {
+    "id": "juno",
+    "home": "https://www.juno.co.uk",
+    "enabled": false,
+    "policy": "Browser timeout, no policy or parser validation. Do not retry automatically.",
+    "lists": [],
+    "pattern": "(?!)",
+    "parser": "unsupported"
+  },
+  {
+    "id": "phonica",
+    "home": "https://www.phonicarecords.com",
+    "enabled": false,
+    "policy": "Public Product/Offer with GBP; catalogue number and vinyl validation incomplete; robots excludes API and sorted genre paths.",
+    "lists": [
+      "/new-releases",
+      "/back-in-stock",
+      "/used-records"
+    ],
+    "pattern": "^/product/[^/]+/\\d+$",
+    "parser": "unsupported"
+  },
+  {
+    "id": "rushhour",
+    "home": "https://www.rushhour.nl",
+    "enabled": false,
+    "policy": "robots explicitly blocks several AI/search agents; do not treat alternate agent identity as permission. Request feed approval.",
+    "lists": [
+      "/new-this-week",
+      "/mailqueue/4174"
+    ],
+    "pattern": "^/record/vinyl/[^/]+$",
+    "parser": "unsupported"
+  }
+]
